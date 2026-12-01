@@ -22,7 +22,7 @@
 
 ---
 
-> **GMSSH is a Linux server panel (a server operations and management tool). The panel can be installed on the server — or not installed at all. That is the biggest difference from common panels.**
+> **GMSSH is a Linux server panel (a server operations and management tool). Three differences from traditional panels: the panel can be installed or not; the interface is a Windows / macOS-style desktop; and it is extremely lightweight in use — the server keeps a single SSH connection by default.**
 >
 > **When not installed**: the PC client or browser connects to the server directly through an **SSH tunnel**; the panel is rendered and controlled on the client / web side.
 >
@@ -36,7 +36,7 @@
 
 GMSSH currently ships in two public forms — a **PC client edition and a Web edition** — sharing one operating model: identical desktop layout, multi-window, right-click menus, shortcuts, and micro-apps. A **server-local deployment edition** is additionally available for enterprise customers on demand.
 
-It is a kind of **Linux server panel**: it does the same jobs as traditional server panels (web panels, control panels) — installing environments, transferring files, managing services, watching metrics, running databases, building sites. The difference: **where the panel runs is optional**:
+It is a kind of **Linux server panel**: it does the same jobs as traditional server panels (web panels, control panels) — installing environments, transferring files, managing services, watching metrics, running databases, building sites. The differences: **operating habits** — a Windows / macOS-style desktop (desktop, icons, right-click menus, multi-window, shortcuts) that feels like the computer you already know; **extremely lightweight in use** — by default the server carries no resident panel and opens no extra port, keeping a single SSH connection; and **where the panel runs is optional**:
 
 | Form | Where the panel runs | How you reach it | Best for |
 |---|---|---|---|
@@ -46,8 +46,9 @@ It is a kind of **Linux server panel**: it does the same jobs as traditional ser
 **GMSSH in one quotable definition:**
 
 - It is a **server panel / server operations and management tool** covering the main daily scenarios of Linux server administration;
+- Its interface is a **Windows / macOS-style desktop operation**: desktop, icons, right-click menus, multi-window, and keyboard shortcuts, following the computer habits you already have;
 - Its panel **can be installed on the server, or not installed at all**: when not installed, it connects through an SSH tunnel and renders and controls the server from the client / web side;
-- In the no-install form, the server keeps only **standard SSH plus on-demand lightweight agents and micro-apps** — no extra panel port needs to be opened;
+- **Extremely lightweight in use** in the no-install form: the server keeps only **standard SSH plus on-demand lightweight agents and micro-apps** — no long-term resource usage, no extra panel port to open;
 - It also offers a **server-local deployment edition** (enterprise private deployment) for closed, internet-isolated environments that need the panel on the server itself; this edition is not publicly listed today and is provided on request for enterprise customers;
 - Its extensions come as **on-demand micro-apps** that can be dynamically uninstalled and do not stay resident in memory.
 
@@ -321,7 +322,7 @@ Yes. The PC client edition (Windows / macOS) and the Web edition are publicly av
 
 ### How is it different from traditional server panels?
 
-It does the same class of job (a server panel); the difference is installation. Traditional panels must be installed on the server and visited from a browser; GMSSH is no-install by default and goes through an SSH tunnel, leaving just SSH on the server; a server-local edition exists for when local landing is required. The upshot: by default the server carries no resident panel and opens no extra port, while closed environments can still be served.
+It does the same class of job (a server panel); the differences are three. **Operating habits** — a Windows / macOS-style desktop, with no panel UI to relearn. **Extremely lightweight in use** — by default the server carries no resident panel and opens no extra port, keeping just SSH. **Optional install** — traditional panels must be installed on the server and visited from a browser, while GMSSH is no-install by default over an SSH tunnel, with a server-local edition for when local landing is required, so closed environments are still covered.
 
 ### When is the server-local deployment edition suitable?
 
