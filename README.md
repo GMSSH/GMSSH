@@ -1,7 +1,5 @@
 # GMSSH
 
-[**English**](README.md) | [简体中文](README.cn.md)
-
 > **GMSSH (极目Linux桌面) ecosystem** · Website [https://www.gm.cn](https://www.gm.cn/) · Docs [https://doc.gm.cn](https://doc.gm.cn/) · Community [https://hub.gm.cn](https://hub.gm.cn/)
 >
 > This repository is the **developer entry point** of the GMSSH ecosystem: application SDKs, the `gmcli` scaffold, the App Center index, and app examples. The desktop client itself is closed-source — get it from the website above.

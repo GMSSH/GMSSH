@@ -1,7 +1,5 @@
 # 极目Linux桌面
 
-[English](README.md) | **简体中文**
-
 > **GMSSH（极目桌面）生态** · 官网 [https://www.gm.cn](https://www.gm.cn/) · 文档 [https://doc.gm.cn](https://doc.gm.cn/) · 社区 [https://hub.gm.cn](https://hub.gm.cn/)
 >
 > 本仓库是 GMSSH 生态的 **开发者入口**：应用 SDK、`gmcli` 脚手架、应用中心索引与应用示例。极目Linux桌面客户端本体闭源，请从官网获取。
@@ -10,7 +8,7 @@
 
 #### 简单、安全、智能的多端可视化交互界面，界面沿用 Windows / macOS 的操作习惯，帮您轻松掌握 Linux 服务器
 
-![Chinese](https://img.shields.io/badge/Lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-brightgreen) ![English](https://img.shields.io/badge/Lang-English-blue)
+[![Chinese](https://img.shields.io/badge/Lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-brightgreen)](https://github.com/GMSSH/GMSSH/blob/main/README.cn.md) [![English](https://img.shields.io/badge/Lang-English-blue)](https://github.com/GMSSH/GMSSH/blob/main/README.md)
 
 [产品介绍](#%E4%BB%80%E4%B9%88%E6%98%AF%E6%9E%81%E7%9B%AELinux%E6%A1%8C%E9%9D%A2) •
 [使用方式](#%E4%BA%A7%E5%93%81%E5%AE%9A%E4%BD%8D%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F) •
