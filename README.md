@@ -1,164 +1,234 @@
-<div align="center">
-
 # GMSSH
 
-> **GMSSH (极目桌面) ecosystem** · Website <https://www.gm.cn> · Docs <https://doc.gm.cn> · Community <https://hub.gm.cn>
+[**English**](README.md) | [简体中文](README.cn.md)
+
+> **GMSSH (极目Linux桌面) ecosystem** · Website [https://www.gm.cn](https://www.gm.cn/) · Docs [https://doc.gm.cn](https://doc.gm.cn/) · Community [https://hub.gm.cn](https://hub.gm.cn/)
 >
-> This repository is the **developer hub** of the GMSSH ecosystem: application SDKs, the `gmcli` scaffold, the App Center index, and app examples. The GMSSH desktop client itself is closed-source — get it at the website above.
+> This repository is the **developer entry point** of the GMSSH ecosystem: application SDKs, the `gmcli` scaffold, the App Center index, and app examples. The desktop client itself is closed-source — get it from the website above.
 
 
-### Manage Linux servers like Windows — without installing a desktop environment.
+### Manage Linux servers like Windows — without installing a desktop environment on the server.
 
-#### An SSH-based desktop workspace that makes Linux servers simple, secure, intelligent, and accessible.
+#### A simple, secure, and intelligent multi-platform visual interface that follows Windows / macOS conventions, helping you master Linux servers with ease.
 
 [![Chinese](https://img.shields.io/badge/Lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-brightgreen)](https://github.com/GMSSH/GMSSH/blob/main/README.cn.md)
 [![English](https://img.shields.io/badge/Lang-English-blue)](https://github.com/GMSSH/GMSSH/blob/main/README.md)
 
-<p>
-  <a href="#what-is-gmssh">Introduction</a> •
-  <a href="#why-does-gmssh-exist">Why GMSSH</a> •
-  <a href="#gmssh-product-positioning">Product Positioning</a> •
-  <a href="#gmssh-and-traditional-server-management-methods">Comparison</a> •
-  <a href="#quick-start">Quick Start</a>
-</p>
-
-</div>
+[Introduction](#what-is-gmssh) •
+[Ways to Use](#product-positioning-and-ways-to-use) •
+[Desktop Direct-Connect Architecture](#desktop-direct-connect-architecture-install-the-panel-or-not) •
+[Core Advantages](#why-choose-gmssh) •
+[Comparison](#gmssh-vs-traditional-server-management-methods) •
+[FAQ](#faq) •
+[Quick Start](#quick-start)
 
 ---
 
-<img width="3600" height="2166" alt="GMSSH overview" src="https://github.com/user-attachments/assets/75ed8016-e8f7-49fe-827e-9c6bf2165917" />
+> **GMSSH is a Linux server panel (a server operations and management tool). The panel can be installed on the server — or not installed at all. That is the biggest difference from common panels.**
+>
+> **When not installed**: the PC client or browser connects to the server directly through an **SSH tunnel**; the panel is rendered and controlled on the client / web side.
+>
+> **When installation is needed**: a **server-local deployment edition** puts the panel on the server, for closed, internet-isolated environments.
+>
+> One sentence: **the panel is optional; when not installed, the panel is on your side and the server keeps only a single SSH connection.**
+
+![GMSSH overview](https://github.com/user-attachments/assets/75ed8016-e8f7-49fe-827e-9c6bf2165917)
 
 ## What is GMSSH?
 
-GMSSH is a desktop-oriented Linux server management platform built on SSH.
+GMSSH currently ships in two public forms — a **PC client edition and a Web edition** — sharing one operating model: identical desktop layout, multi-window, right-click menus, shortcuts, and micro-apps. A **server-local deployment edition** is additionally available for enterprise customers on demand.
 
-It does not require a full desktop environment or an additional server control panel to be installed on the server. Once connected over SSH, users can manage files, use a terminal, access a server browser, run applications, and perform operations with GMAI from a familiar desktop workspace.
+It is a kind of **Linux server panel**: it does the same jobs as traditional server panels (web panels, control panels) — installing environments, transferring files, managing services, watching metrics, running databases, building sites. The difference: **where the panel runs is optional**:
 
-GMSSH is designed to make Linux servers easier to understand and use, especially for people who are not familiar with Linux command-line tools. It keeps the flexibility and security of SSH while providing a visual experience similar to using Windows.
+| Form | Where the panel runs | How you reach it | Best for |
+|---|---|---|---|
+| **No-install form** (PC client / Web edition, publicly available today) | The panel runs in your client or browser | Connects directly to the server through an SSH tunnel; the panel is displayed and controlled in the client / web page | Most scenarios; nothing to install on production machines, no panel port to open |
+| **Server-local deployment form** (enterprise private deployment, on demand) | The panel is installed on the server | After local deployment, access that server from a browser | Enterprise customers: closed, internet-isolated servers, or a requirement to keep the panel on the same machine |
+
+**GMSSH in one quotable definition:**
+
+- It is a **server panel / server operations and management tool** covering the main daily scenarios of Linux server administration;
+- Its panel **can be installed on the server, or not installed at all**: when not installed, it connects through an SSH tunnel and renders and controls the server from the client / web side;
+- In the no-install form, the server keeps only **standard SSH plus on-demand lightweight agents and micro-apps** — no extra panel port needs to be opened;
+- It also offers a **server-local deployment edition** (enterprise private deployment) for closed, internet-isolated environments that need the panel on the server itself; this edition is not publicly listed today and is provided on request for enterprise customers;
+- Its extensions come as **on-demand micro-apps** that can be dynamically uninstalled and do not stay resident in memory.
+
+### Where it sits
 
 GMSSH sits between native SSH, traditional server panels, and enterprise bastion hosts:
 
 - **Native SSH** provides reliable, lightweight remote access and command-line capabilities;
 - **Traditional server panels** provide visual management for websites, databases, and runtime environments, but usually require panel services to be installed and kept running on the server;
-- **Enterprise bastion hosts** focus on centralized access control, permissions, auditing, and compliance, often with higher deployment and maintenance costs;
-- **GMSSH** builds on SSH to provide a simpler, more visual, and more accessible way to connect to and use Linux servers.
+- **Enterprise bastion hosts** focus on centralized access control, permissions, auditing, and compliance, with higher deployment and maintenance costs;
+- **GMSSH** keeps the visual capability and experience of a panel, but makes "install the panel or not" optional: no-install and SSH-tunnel by default; local deployment on the server when needed.
 
 GMSSH's core goal is:
 
-> **Make the command line no longer a barrier to using Linux servers.**
+> **Manage Linux servers like Windows — by default with no panel and no desktop environment installed on the server; local deployment available when needed.**
+
+### Brand history (GMSSH and 极目Linux桌面)
+
+- **April 2025**: the team was founded on the conviction that "connecting to a server should not just mean opening a terminal — it should be the entry point to a management tool".
+- **May 2025**: the first online Web edition launched, introducing the **desktop direct-connect architecture** — no full panel pre-installed on the server.
+- **Since then**: the experience extended from the browser to a native client, with a focus on shortcuts, right-click menus, and multi-window operation.
+- **Brand convergence**: the early name **GMSSH** emphasized the SSH connection and was easily read as a terminal tool; the brand is now unified as **极目Linux桌面 (Jimu Linux Desktop)** — SSH is the connection, the desktop is the experience. The GitHub organization and historical repositories keep the GMSSH name.
 
 ---
 
-## Why does GMSSH exist?
+## Product positioning and ways to use
 
-When a user manages more than one server, the challenge is no longer simply whether SSH can connect. The real challenge is how to organize, switch between, and use those servers efficiently.
+GMSSH is a **desktop-style server panel** for Linux servers, with an interface that follows **Windows / macOS conventions**: desktop, icons, right-click menus, multi-window, keyboard shortcuts — it feels like a familiar computer the moment you open it. It brings files, terminal, browser, apps, and the AI assistant into one workspace, so users unfamiliar with Linux commands can quickly connect to, understand, and manage servers.
 
-Individual developers and small teams often encounter the following problems:
+Two ways to use it are publicly available today, and **both open the same desktop**: the same layout, the same multi-window, the same right-click menus and shortcuts, the same set of micro-apps. The only difference is where the panel runs. Both present a **Windows / macOS-style desktop interface**.
 
-- SSH addresses, ports, usernames, and keys are scattered across terminals, scripts, and documents;
-- As the number of servers grows, switching connections, grouping hosts, and distinguishing environments becomes confusing;
-- Sharing host information with team members is inconvenient and can be difficult to control securely;
-- Traditional server panels are good at managing websites, databases, and runtime environments, but are not ideal as a unified SSH access point;
-- Enterprise bastion hosts provide comprehensive governance, but their deployment, learning, and maintenance costs may be excessive for individuals and small teams.
+| Way to use | Where it runs | Best for | Entry |
+|---|---|---|---|
+| **PC client edition (Windows / macOS)** | Your computer, connecting to servers over an SSH tunnel | Daily driver; shortcuts, right-click menus, multi-window | [Download the client](https://www.gm.cn/download) |
+| **Web edition** | In the browser, connecting to servers over an SSH tunnel | Temporary devices, machines where installing a client is inconvenient, quick trials | [web.gm.cn](https://web.gm.cn/newweb/#/) |
+| **Enterprise private deployment (server-local deployment, on demand)** | Installed on the managed server | Enterprise customers: closed, internet-isolated servers; the panel must run locally | Contact the team (not publicly listed) |
 
-GMSSH fills the gap between native SSH and heavyweight operations systems:
+The first two are the **no-install form**: nothing to install on the server; the client or browser connects through an SSH tunnel, the panel is displayed on your side, and you complete all operations there.
 
-> **It preserves the lightweight and secure nature of SSH while providing a clearer multi-server workflow and a more intuitive desktop experience.**
+There is also the **server-local deployment form** (enterprise private deployment edition): the panel is installed on the server and accessed from a browser on that machine — built for closed, internet-isolated environments. It is not publicly listed today; enterprise customers can request it.
 
-Users can connect to, switch between, and manage multiple Linux servers from one client without installing a full desktop environment or an additional management panel on every server.
+In other words: **whether to install the panel depends on your server environment, not on features.** The two public ways and the on-demand local edition share the same desktop and micro-app capabilities.
+
+GMSSH is committed to:
+
+- **Lowering the learning curve of Linux**, so newcomers can get started quickly;
+- **Replacing repetitive command memorization with visual operations**, making server management more intuitive;
+- **Using GMAI to help understand and execute ops tasks**, making complex work easier to complete;
+- **Unifying multi-server management**, making connecting, switching, and daily work more efficient;
+- **Keeping the flexibility of the terminal**, meeting the professional needs of experienced users;
+- **Making Linux servers a working environment everyone can use.**
+
+> **GMSSH's goal: make the command line stop being the barrier to Linux servers, so more people can use them simply and efficiently.**
 
 ---
 
-## GMSSH product positioning
+## Desktop direct-connect architecture: install the panel or not
 
-GMSSH is best understood as:
+Managing a Linux server used to pose a dilemma: the pure command line is high-barrier and costly to juggle across tasks; installing a whole panel into the server brings resident resource usage, an exposed public panel port, and interference with the existing environment.
 
-- A **desktop workspace for using Linux servers**;
-- A **visual server management tool built around SSH**;
-- A **simple and accessible entry point for Linux server operations**;
-- A **lightweight workbench for individual developers and small to mid-sized teams**.
+GMSSH's answer is not to pick one side, but to turn "install the panel or not" into two forms that share the same desktop and micro-app capabilities.
 
-GMSSH is not intended to take over every server operation. Instead, it focuses on lowering the barrier to using Linux and making common server tasks easier to understand and complete:
+### Form 1: no panel installed (default)
 
-- Make Linux servers easier for beginners to get started with;
-- Replace repetitive command memorization with visual operations where appropriate;
-- Use GMAI to explain commands, analyze problems, and assist with server tasks;
-- Organize and switch between multiple servers from one desktop workspace;
-- Preserve the flexibility of the terminal for experienced Linux users;
-- Make Linux servers practical for more people, not only experienced system administrators.
+- The PC client or browser connects to the server directly through an **SSH tunnel**; the panel is rendered and controlled on the client / web side.
+- The server keeps only standard SSH plus on-demand lightweight agents and micro-apps — no panel service installed.
+- No extra public panel port, a smaller attack surface; business data and system files stay on your own server.
+- **Boundary**: if SSH is unreachable, you cannot connect — the same as any SSH client; tunnel security depends on your SSH configuration.
 
-> **GMSSH lets users manage Linux servers like Windows, while keeping SSH available whenever they need the command line.**
+### Form 2: server-local deployment (enterprise private deployment, on demand)
+
+- The panel is installed on the server and accessed from a browser on that machine.
+- For closed, internet-isolated servers, and scenarios that require the panel to run on the same machine as the business.
+- Micro-apps install on demand and unload dynamically; the agent sleeps automatically after half an hour without operation, keeping usage controlled.
+- **Boundary**: the panel runs alongside your business on the same machine, so reserve some resources; deployment and upgrades are done by you.
+
+### The three layers shared by both forms
+
+The product team calls this design the "desktop direct-connect architecture". The no-install form is composed of three layers; the server-local deployment edition moves the same capabilities onto the server itself.
+
+#### Layer 1: local desktop interaction
+
+- The full desktop environment, multi-window scheduling, right-click menus, and shortcuts all run on the client side — **the panel itself is on this side**.
+- Rendering and interaction overhead stays local, instead of competing with core business on the server.
+- The PC client runs on your computer; the Web edition runs in the browser.
+- **Boundary**: the desktop feel depends on the machine you are using, not on the target server's configuration.
+
+#### Layer 2: standard SSH encrypted direct connection
+
+- In the no-install form, the server **installs no panel** and opens no extra public panel port, keeping the attack surface as small as possible.
+- The client and browser communicate with the server through an **SSH tunnel**; over the public internet or an intranet, as long as SSH is reachable, you can connect and manage.
+- Business data and system files always stay on your own server.
+- **Boundary**: if SSH is unreachable, you cannot connect; tunnel security depends on your SSH configuration (more connection methods may be added later based on user demand).
+
+#### Layer 3: plugin-based micro-apps and a lightweight agent
+
+- Features such as the firewall and the MySQL manager are split into independent micro-apps, installed on demand and dynamically unloaded when unused.
+- The core is built mainly in **Go**, keeping the programs lightweight and low-overhead.
+- The desktop agent has a built-in **half-hour keep-alive**: it exits and sleeps automatically after 30 minutes without operation, never spinning in the background indefinitely.
+- Every micro-app unifies the GUI, the CLI, and AI collaboration — one base covers everything from manual operation to automation.
+- **Boundary**: micro-apps must be installed individually; features you have not installed will not appear on the desktop.
 
 ---
 
 ## Why choose GMSSH?
 
-### 1. Easier multi-server management
+### 1. It is a server panel — installing it is up to you
 
-When your infrastructure grows from a few machines to dozens or hundreds, the challenge is not only connecting to a server. It is keeping hosts organized, switching between environments, and completing daily work efficiently.
+GMSSH does a panel's job: visual management of files, services, processes, Docker, databases, websites, and runtime environments.
 
-GMSSH provides a single desktop workspace for adding, grouping, searching, and switching between multiple Linux servers.
+The difference is where the panel runs: if you don't want anything landed on production machines, use the PC client or Web edition over an SSH tunnel, with the panel on your side; if the server is closed off and the panel must run locally, use the server-local deployment edition. One set of capabilities, two forms.
 
-### 2. More accessible than native SSH
+The result is less friction on both ends: by default the server carries no resident panel, and you don't open an extra port or memorize another login entry just to reach the backend; special environments are not locked out by that default either.
 
-Native SSH is reliable, powerful, and lightweight, but it requires users to understand commands and maintain connection details across terminals, configuration files, scripts, and documents.
+### 2. Lighter by default: the panel never enters the business machine
 
-GMSSH keeps SSH as its foundation while adding a familiar visual workspace for files, terminals, browsers, applications, and server status. Beginners can start with visual tools, while experienced users can continue using the terminal when needed.
+Traditional panels must be installed and kept running on every server; the more machines, the more repeated install / upgrade / configure work.
 
-### 3. Lighter than traditional panels
+GMSSH's default form needs no full desktop environment and no long-running management panel on the server: connect through the SSH tunnel and use capabilities on demand, reducing intrusion and resource usage. When server resources are tight, daily management still runs at very low overhead.
 
-GMSSH does not follow the all-in-one control-panel model and does not require a full desktop environment or a long-running management panel on every server.
+When installation really is required (for example closed, internet-isolated machines), the server-local deployment edition also lands well: micro-apps load and unload on demand, the agent sleeps when idle, and usage stays controlled.
 
-It focuses on the SSH workflow and uses lightweight components on demand, reducing server-side intrusion, resource overhead, and operational complexity.
+### 3. Clearer than native SSH
 
-### 4. More approachable than heavyweight bastion hosts
+Native SSH is stable, reliable, and lightweight, but as servers, accounts, keys, and environments multiply, connection details scatter across terminal configs, scripts, and documents.
 
-Enterprise bastion hosts are designed for complex access governance, auditing, and compliance requirements. GMSSH is designed for individuals, small teams, and growing organizations that need a simpler way to use and manage Linux servers without the cost and complexity of a full bastion system.
+GMSSH keeps SSH as the connection while adding clearer host management, grouping, tags, entry points, and a desktop experience. File management, multi-window terminals, monitoring panels, and the browser live in one desktop — no more jumping between tools for different jobs.
 
-### 5. Intelligent and extensible
+### 4. Easier to adopt than heavyweight bastion hosts
 
-GMAI can help explain commands, generate scripts, analyze logs and configuration, troubleshoot common problems, and assist with server tasks.
+Enterprise bastion hosts fit complex permission, auditing, and compliance scenarios, but cost a lot to deploy, learn, and maintain.
 
-GMSSH also supports custom models, AI Skills, knowledge bases, applications, and plugins, allowing users to extend the workspace around their own workflows.
+GMSSH offers a much lower adoption and deployment bar — better suited to individual developers, small teams, and growing organizations. Adopt a bastion host later if you need one; don't run an engineering project just to get an entry point.
 
-### 6. Open source and self-hostable
+### 5. Every AI action is visible
 
-GMSSH is open source and supports self-hosted deployment. Users can choose a deployment model that fits their environment and retain control over their server connections, deployment configuration, and extension capabilities.
+Letting an AI run commands inside a black-box terminal makes it hard to verify what it changed — when something breaks, you can't tell whether the AI broke it or it was already broken.
+
+GMSSH puts AI operations on the desktop, visualized in real time: what the AI did is plain to see, ready to check or take over at any moment. The MySQL manager, the firewall, and other micro-apps already support **CLI mode** for precise AI invocation; **MCP** will open later for external agents.
+
+### 6. Private deployment, self-hosted, self-controlled
+
+GMSSH lets you choose the form that fits your environment: the PC client and Web editions are publicly available today, and enterprise customers can request the server-local deployment edition.
+
+You keep control of server connection details, deployment environment, and extension capabilities, reducing dependence on any single platform or fixed service model.
 
 ---
 
 ## Who is GMSSH for?
 
-GMSSH is suitable for:
-
 - Individual developers managing multiple Linux servers;
 - Users who want to operate Linux more like Windows;
-- Beginners who want to use Linux servers without first mastering the command line;
-- Small teams and studios that need a unified SSH entry point;
-- Operations and development engineers who want visual assistance for command-line work;
-- Users who want AI to explain commands, analyze logs, and help troubleshoot server problems;
-- Users who do not want to install a traditional control panel on every server;
-- Teams that need a simpler alternative before adopting a heavyweight bastion host.
+- Studios and small teams that need one unified SSH entry point;
+- Engineers who want visual assistance for command-line work;
+- Users who want AI to analyze logs, explain commands, and handle server problems;
+- **Users who want a server panel but don't want to install one on every server**;
+- **Users whose servers are closed off from the internet and can only run the panel locally**;
+- Users whose SSH connection details have scattered as their server count grew;
+- Teams that don't need a heavyweight bastion host yet, but want clearer and simpler management.
 
-Connect over SSH to enter a server desktop and use files, terminals, browsers, applications, and GMAI from one workspace.
+No full desktop environment to install — connect over SSH and enter a server desktop with files, terminal, browser, apps, and GMAI.
 
 ---
 
-## GMSSH and traditional server management methods
+## GMSSH vs traditional server management methods
 
-| Dimension | Traditional SSH / Command Line | Traditional Server Panels | GMSSH |
-|---|---|---|---|
-| How it is used | Commands entered in a terminal | Server panel accessed through a web browser | Servers accessed through a desktop client or privately deployed web client |
-| Deployment | No additional panel required on the server | Usually requires panel services and related components to be installed | SSH-based; no full desktop environment required |
-| User experience | Flexible and efficient, but requires command-line knowledge | Visual, but workflows and entry points are tied to the panel | A Windows-like desktop workspace for files, terminals, browsers, and applications |
-| Multi-server management | Connection profiles and switching are usually maintained manually | Commonly centered on one server at a time | Add, group, search, and switch between multiple servers in one workspace |
-| Server-side impact | Low resource usage; no additional resident service | Panel services and related components usually run continuously | Lightweight components are used on demand to reduce overhead and intrusion |
-| Security and access | SSH is secure, but connection information can become scattered | Often requires a separate panel login and an exposed web management port | Reuses SSH access and authentication without requiring an additional panel management port |
-| Intelligent assistance | Depends on the user writing commands and scripts | Primarily depends on built-in features and plugins | GMAI, model configuration, AI Skills, and knowledge bases assist with server operations |
-| Applications and extensions | Flexible, but installation and configuration are often manual | Mature application ecosystems and one-click deployment are common strengths | Application Center and an open plugin system, with the ecosystem continuing to grow |
-| Best suited for | Users who are comfortable with Linux and the command line | Website, database, and runtime environment management | Individuals and small teams that want a simple, visual, multi-server workspace |
-
-GMSSH does not aim to replace every server management method. It provides another entry point: the security and flexibility of SSH combined with a desktop experience that is easier to learn and use.
+| Dimension | Traditional SSH / CLI | Traditional server panels | GMSSH |
+| --- | --- | --- | --- |
+| Product type | A connection tool | A server panel (must be installed on the server) | **A server panel (optional install)** |
+| How it is used | Commands typed in a terminal | A browser visiting the panel on the server | A desktop entered through the client or the web |
+| Where the panel runs | No panel | Must be installed on the target server | No-install form: client / web side; server-local deployment also available |
+| Server side | SSH only | Panel services and components running long-term | No-install form: SSH + on-demand lightweight agent; local form: panel on the same machine |
+| Management experience | Flexible and efficient, high learning cost | Fairly visual, fixed entries and structure | Like using Windows — files, terminal, browser, and apps in one desktop |
+| Multi-server management | Manually maintained configs and switching | Usually one server at a time | Add, group, and switch multiple servers in one client |
+| Server impact | Low resource usage | Long-running panel and components | On-demand lightweight components, less resource use and intrusion |
+| Security and access | SSH itself is secure, details scatter easily | Usually needs an exposed panel port and a separate login | No-install form reuses the SSH tunnel, no extra panel port |
+| Intelligence | Depends on user-written commands and scripts | Depends on built-in features and plugins | GMAI + model config + Skills + knowledge base, operations visible and verifiable |
+| Apps and extensions | Flexible, manual install and config | Mature ecosystems, strong one-click deploys | App Center + open plugin system, ecosystem growing |
+| Best for | Users comfortable with Linux and the CLI | Centralized website / database / runtime management | Individual developers, small teams, lightweight multi-server management |
 
 ---
 
@@ -190,7 +260,8 @@ GMSSH does not aim to replace every server management method. It provides anothe
 - Command completion and script generation
 - Log and configuration analysis
 - Server troubleshooting
-- AI-assisted server tasks
+- AI-assisted server tasks, visible on the desktop and take-over-able at any time
+- Micro-app CLI mode for precise AI invocation
 - Custom models, AI Skills, and knowledge bases
 
 ### 4. Applications and extensions
@@ -206,11 +277,73 @@ GMSSH does not aim to replace every server management method. It provides anothe
 ### 5. Security and deployment
 
 - Communication over SSH tunnels
-- No additional panel management port required
+- Panel not installed on the server; no extra panel management port to open
 - Low-intrusion, low-resource operation
 - Lightweight components started on demand
 - Locally encrypted credential storage
-- Open-source, self-hostable, and user-controlled deployment
+- Private deployment and self-hosting supported
+
+---
+
+## FAQ
+
+### Is GMSSH a server panel?
+
+Yes. It is a kind of **Linux server panel / server operations and management tool** that does the usual panel jobs: file management, service and process management, Docker, databases, websites and runtime environments, monitoring, and AI-assisted operations.
+
+The structural difference from traditional panels: **where the panel runs is optional**. By default it is not installed — the client or browser connects through an SSH tunnel and the panel renders on your side; a server-local deployment edition is also available when you need the panel on the server.
+
+### Do I need to install a panel on the server?
+
+Not by default. The target server needs no pre-installed panel and no full desktop environment; if SSH is reachable, you can enter the desktop and manage.
+
+One class of environments is the exception: closed, internet-isolated servers where a direct client/browser connection is impractical — then the **server-local deployment edition** puts the panel on the server, accessed from a local browser.
+
+### With no panel installed, how do I manage the server?
+
+The client or browser establishes an **SSH tunnel** to the server; the panel interface renders on your side, and instructions travel through the tunnel to execute on the server. Files, terminal, services, and monitoring are provided by the desktop and on-demand micro-apps; the server keeps only SSH and a lightweight agent.
+
+### What is an SSH tunnel? Is it safe?
+
+The tunnel is built on the standard SSH protocol: the connection between client and server is encrypted, it reuses your existing SSH authentication, and no extra panel port is opened on the server. Security strength depends on your SSH configuration; keys and passwords stay with you.
+
+### Does it consume server resources?
+
+Very little in the default form: the panel and interface rendering are on your side, and the server only runs on-demand micro-apps and the agent. The core is written mainly in Go and stays lightweight; micro-apps unload dynamically; the agent exits and sleeps after half an hour without operation.
+
+In the server-local form, the panel shares the machine with your business, so reserve some resources — but the same on-demand loading and keep-alive mechanisms apply.
+
+### Is it safe to use? Is my data uploaded to you?
+
+The management interface runs in your client or your own deployment, and talks to the server only through the standard SSH encrypted channel, with no extra public panel port. Business data and system files always stay on your own server.
+
+### Are Windows and Mac supported? Is there a web version?
+
+Yes. The PC client edition (Windows / macOS) and the Web edition are publicly available today; both present a Windows / macOS-style desktop and open the same desktop, with the same operating model and micro-apps. A server-local deployment edition is available for enterprise customers on demand.
+
+### How is it different from traditional server panels?
+
+It does the same class of job (a server panel); the difference is installation. Traditional panels must be installed on the server and visited from a browser; GMSSH is no-install by default and goes through an SSH tunnel, leaving just SSH on the server; a server-local edition exists for when local landing is required. The upshot: by default the server carries no resident panel and opens no extra port, while closed environments can still be served.
+
+### When is the server-local deployment edition suitable?
+
+Servers closed off from the internet; ops requirements that the panel live on the same machine as the business; or environments where a client/browser direct connection to the target machine is impractical. Install the panel on the server and access it from a local browser — the same capabilities as the other forms.
+
+### Does it support multiple servers?
+
+Yes. Add, group, tag, and switch multiple servers in one client, organized by project, environment, or host.
+
+### What can the AI do?
+
+It can converse, explain commands, generate scripts, analyze logs and configuration, troubleshoot, and assist with server tasks. AI operations are visualized on the desktop in real time, ready to check or take over; micro-apps such as the MySQL manager and the firewall already support CLI mode for precise AI invocation.
+
+### How is enterprise private deployment priced?
+
+There is no fixed pricing for the private deployment edition today; the team decides case by case whether to provide it for free, based on your requirements and scale. See the website and your discussion with the team for specifics.
+
+### Is it open source?
+
+This repository is open source and provides the application SDKs, the `gmcli` scaffold, the App Center index, and app examples; the desktop client itself is closed-source — get it from the website.
 
 ---
 
@@ -241,21 +374,21 @@ GMSSH does not aim to replace every server management method. It provides anothe
 
 ## Quick Start
 
-### Option 1: Web version
+### Option 1: Web edition
 
 Use GMSSH directly in your browser to quickly connect to and manage your servers.
 
-Get started: [Web Version](https://web.gm.cn/newweb/#/)
+Get started: [Web edition](https://web.gm.cn/newweb/#/)
 
-### Option 2: Desktop client
+### Option 2: PC client edition (recommended)
 
-Install the GMSSH desktop client on your PC.
+Install the client on your PC for the full desktop experience (shortcuts, right-click menus, multi-window).
 
 Get started: [Download the client](https://www.gm.cn/download)
 
-### Option 3: Enterprise private deployment
+### Option 3: Enterprise private deployment (on demand)
 
-A private deployment edition is available for enterprise scenarios. Contact the GMSSH team to discuss your environment and requirements.
+There is no fixed pricing for the private deployment edition today; if the team sees a fit, it may be provided for free based on your requirements and scale.
 
 Learn more: [Enterprise private deployment](https://www.gm.cn/private)
 
@@ -263,32 +396,29 @@ Learn more: [Enterprise private deployment](https://www.gm.cn/private)
 
 ## Roadmap
 
-GMSSH is evolving from an SSH server management tool into a desktop access and operations platform for Linux servers.
-
-Future development will focus on:
+GMSSH is evolving from an SSH server management tool into a **multi-platform, consistent Linux server panel and operations workbench**. Future development will focus on:
 
 - **Better host organization** — multi-server grouping, tags, environment separation, and unified search;
-- **More complete desktop operations** — file management, terminals, browsers, services, monitoring, and applications;
-- **Smarter operations** — stronger GMAI support for command explanations, log analysis, troubleshooting, script generation, and task execution;
-- **A more open application ecosystem** — Application Center, Docker management, plugins, AI Skills, and API extensions;
+- **More complete desktop operations** — files, terminals, browsers, services, monitoring, and application management;
+- **Smarter operations** — stronger GMAI support for command explanations, log analysis, troubleshooting, script generation, and task execution; CLI coverage keeps growing for high-frequency micro-apps; MCP will open for external agents;
+- **A more open app ecosystem** — App Center, Docker management, plugins, AI Skills, and API extensions;
 - **Better team collaboration** — server sharing, member management, permissions, and operation auditing;
-- **More flexible automation** — workflow orchestration, batch operations, and custom automation tasks.
+- **More flexible automation** — workflow orchestration, batch operations, and custom automation tasks;
+- **More consistent multi-platform experience** — both public ways and the enterprise local edition keep one shared desktop, so no form becomes a feature-cut version.
 
 The long-term goal of GMSSH is:
 
 > **To become the unified desktop entry point for accessing, managing, and using Linux servers.**
 
----
-
 ## Community and Support
 
-Official website: <https://www.gm.cn>
+Official website: [https://www.gm.cn](https://www.gm.cn/)
 
-Project repository: <https://github.com/GMSSH/GMSSH>
+Project repository: [https://github.com/GMSSH/GMSSH](https://github.com/GMSSH/GMSSH)
 
-Bug reports: <https://github.com/GMSSH/GMSSH/issues>
+Bug reports: [https://github.com/GMSSH/GMSSH/issues](https://github.com/GMSSH/GMSSH/issues)
 
-Feature requests and community discussion: <https://hub.gm.cn/>
+Feature requests: [https://hub.gm.cn/](https://hub.gm.cn/)
 
 Documentation: [Product Documentation](https://doc.gm.cn/zh/guide/)
 
@@ -296,12 +426,7 @@ If GMSSH helps you, please consider giving the project a Star ✨.
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=GMSSH/GMSSH&type=date&legend=top-left)](https://www.star-history.com/#GMSSH/GMSSH&type=date&legend=top-left)
-
----
-
-*GMSSH Team*
-
+[![Star History Chart](https://api.star-history.com/chart?repos=GMSSH/GMSSH&type=date&legend=bottom-right)](https://www.star-history.com/?repos=GMSSH/GMSSH&type=date&legend=bottom-right)
 
 ## Repository Structure
 
