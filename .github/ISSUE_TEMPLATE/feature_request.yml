@@ -1,0 +1,17 @@
+name: Feature Request / 功能建议
+description: Suggest a new feature, micro-app, or SDK improvement / 提交新功能、微应用或 SDK 改进建议
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: usecase
+    attributes:
+      label: Use Case / 使用场景
+      description: What workflow or pain point are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution / 期望的方案
+    validations:
+      required: true
