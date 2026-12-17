@@ -2,13 +2,13 @@
 
 # GMSSH — No Panel to Install. Just SSH.
 
-<p align="center"><a href="./LICENSE"><img src="https://img.shields.io/badge/SDK%20License-MIT-10b981.svg" alt="MIT License" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/download"><img src="https://img.shields.io/badge/Platform-Windows%20%C2%B7%20macOS%20%C2%B7%20Web-3b82f6.svg" alt="Windows macOS Web" height="20" align="absmiddle"></a> <a href="#1-what-is-gmssh"><img src="https://img.shields.io/badge/Server%20Install-Optional%20(SSH%20Only)-6366f1.svg" alt="Zero Server Install" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-waf"><img src="https://img.shields.io/badge/Featured%20App-GM%20WAF-0ea5e9.svg" alt="Featured App GM WAF" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/GMSSH/releases"><img src="https://img.shields.io/badge/Latest-v2.0.5-334155.svg" alt="Latest Release v2.0.5" height="20" align="absmiddle"></a></p>
+<p align="center"><a href="./LICENSE"><img src="https://img.shields.io/badge/SDK%20License-MIT-10b981.svg" alt="MIT License" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/download"><img src="https://img.shields.io/badge/Platform-Windows%20%C2%B7%20macOS%20%C2%B7%20Web-3b82f6.svg" alt="Windows macOS Web" height="20" align="absmiddle"></a> <a href="#1-what-is-gmssh"><img src="https://img.shields.io/badge/Server%20Panel-Zero%20Install%20(SSH%20Only)-6366f1.svg" alt="No Panel to Install" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-waf"><img src="https://img.shields.io/badge/Featured%20App-GM%20WAF-0ea5e9.svg" alt="Featured App GM WAF" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/GMSSH/releases"><img src="https://img.shields.io/badge/Latest-v2.0.5-334155.svg" alt="Latest Release v2.0.5" height="20" align="absmiddle"></a></p>
 
 <p align="center"><strong>English</strong> · <a href="./README.cn.md">简体中文</a></p>
 
 </div>
 
-**GMSSH** is a visual Linux server management workbench that runs a **Windows / macOS-style desktop UI directly over standard SSH**—with **nothing to install on your production servers** and **no extra management ports to open**. Manage files, terminals, containers, Nginx, databases, and security apps from one workspace, or deploy on-premises for air-gapped enterprise environments.
+**GMSSH** is a visual Linux server management workbench that delivers a **Windows / macOS-style desktop UI directly over standard SSH**—**no panel to install on your target servers** and **no extra management ports to open**. Manage files, terminals, containers, Nginx, databases, and security apps from PC client, browser, or a self-hosted private deployment inside your own network.
 
 > **Repository Scope**: This repository hosts the open-source **GMSSH developer ecosystem**—App SDKs (Python / Go / Frontend), the `gmcli` scaffold, App Center index, and sample apps. The GMSSH desktop client itself is closed-source; download it from [gmssh.com](https://www.gmssh.com/download).
 >
@@ -16,8 +16,8 @@
 
 | Key Facts | Details |
 | :--- | :--- |
-| **Core Model** | Desktop UI rendered locally (PC client or browser) over encrypted **SSH tunnels**; zero resident server panel by default |
-| **Platforms** | Native **Windows / macOS** client, **Web** edition, and on-demand **Enterprise Private Deployment** |
+| **Core Model** | **No panel to install on target servers**: desktop UI rendered in PC client or browser over encrypted **SSH**, zero resident panel daemon or extra exposed port |
+| **Platforms & Deployment** | Native **Windows / macOS** client, **Web** edition, and self-hosted **Private Deployment** (web-based intranet access over SSH) |
 | **Built-in Capabilities** | Multi-window desktop, visual SFTP file manager, terminal + **GMAI** ops assistant, server browser, on-demand micro-apps |
 | **Official Security App** | **[GM WAF (`Web Firewall (WAF)`)](https://github.com/GMSSH/gm-waf)** — Host Nginx WAF (`~68 MB` idle RSS, zero Docker, `84.50%` BlazeHTTP detection) |
 | **Developer Ecosystem** | Open-source SDKs (`simplejrpc`, `gmcli`, `gm-app-sdk`, Go/Python skeletons) under MIT / ISC |
@@ -32,18 +32,18 @@
 
 GMSSH bridges the gap between **raw SSH terminals** (lightweight, zero footprint, CLI-only) and **traditional web panels** (visual UI, but force you to install a heavy resident daemon and expose an admin port on every server).
 
-- **Default No-Install Mode (PC Client & Web)**: Connect straight over your existing SSH port. The desktop UI runs on your machine or browser; your server stays clean with no resident panel process and no exposed web admin port.
-- **Enterprise Local Mode (On Demand)**: For air-gapped or intranet-only clusters that require local installation, GMSSH offers a self-hosted private deployment edition with the exact same desktop experience and micro-apps.
+- **PC Client & Web Edition**: Connect straight over your existing SSH port from your desktop app or browser—nothing to install on target servers and no extra admin port exposed.
+- **Private Deployment (Self-Hosted Web Access)**: Deploy the GMSSH web entry inside your own intranet or air-gapped network, then open it in your browser to connect into your Linux servers over SSH—keeping all traffic strictly internal while still requiring no panel on managed servers.
 
 ---
 
 ## 2. Quick Start
 
-| Option | Where It Runs | Best For | Entry |
+| Option | How It Works | Best For | Entry |
 | :--- | :--- | :--- | :--- |
-| **PC Client (Recommended)** | Windows / macOS | Daily driver: multi-window, right-click menus, native shortcuts | **[Download GMSSH](https://www.gmssh.com/download)** |
-| **Web Edition** | Any modern browser | Instant trial, temporary devices, zero local install | **[Open web.gmssh.com](https://web.gmssh.com/newweb/)** |
-| **Enterprise Private Deployment** | On your own server | Air-gapped networks, strict intranet isolation & compliance | **[Learn More](https://www.gmssh.com/private)** |
+| **PC Client (Recommended)** | Native Windows / macOS app connecting over SSH | Daily driver: multi-window, right-click menus, native shortcuts | **[Download GMSSH](https://www.gmssh.com/download)** |
+| **Web Edition** | Official browser client connecting over SSH | Instant trial, temporary devices, zero local install | **[Open web.gmssh.com](https://web.gmssh.com/newweb/)** |
+| **Private Deployment** | Self-hosted web gateway in your intranet connecting to servers over SSH | Intranet / air-gapped networks, team self-hosting & compliance | **[Learn More](https://www.gmssh.com/private)** |
 
 ---
 
@@ -67,10 +67,10 @@ GMSSH's flagship security app attaches directly to your existing host Nginx with
 | Dimension | Native SSH | Traditional Web Panels | Enterprise Bastion Hosts | **GMSSH** |
 | :--- | :--- | :--- | :--- | :--- |
 | **Visual Operations** | CLI only | Visual web UI | Access & audit focus | **Windows / macOS-style desktop UI** |
-| **Server Footprint** | Minimal | Resident panel + exposed port | Centralized heavy deployment | **Zero panel install by default** (SSH tunnel) |
-| **Extra Public Port** | None | Required (`:8888`, etc.) | Required | **None** in default mode |
+| **Server Footprint** | Minimal | Resident panel + exposed port | Centralized heavy deployment | **Zero panel install** (direct SSH) |
+| **Extra Public Port** | None | Required (`:8888`, etc.) | Required | **None** |
 | **AI Assistance** | External tools | Limited / bolted-on | Rarely integrated | **Built-in GMAI** with visible command execution |
-| **Air-Gapped Support** | Yes | Yes | Yes | **Optional enterprise local edition** |
+| **Private / Intranet Deployment** | Yes | Yes | Yes | **Supported (self-hosted web access over SSH)** |
 
 ---
 
@@ -120,10 +120,10 @@ GMSSH's flagship security app attaches directly to your existing host Nginx with
 ## 6. FAQ
 
 **Do I need to install a panel or desktop environment on my Linux server?**  
-No. By default GMSSH connects over standard SSH; the desktop UI runs locally in the PC client or browser, leaving your server with zero resident panel overhead and no extra open ports.
+No. GMSSH connects over standard SSH from the PC client, Web edition, or your self-hosted private web deployment—no panel or desktop environment needs to be installed on managed Linux servers.
 
-**Is SSH tunnel direct-connect safe? Is my server data uploaded?**  
-Traffic runs over standard encrypted SSH directly between your client and your server. Credentials and operational data stay under your control; for strict intranet isolation, use the enterprise private deployment edition.
+**Is SSH direct-connect safe? Is my server data uploaded?**  
+Traffic runs over standard encrypted SSH directly between your client/gateway and your server. Credentials and operational data stay under your control; for strict intranet isolation, self-host the Private Deployment edition inside your own network.
 
 **What platforms are supported?**  
 Windows, macOS, and modern Web browsers for the client; any standard Linux distribution with SSH on the server side.
@@ -131,8 +131,8 @@ Windows, macOS, and modern Web browsers for the client; any standard Linux distr
 **What is open source in this repository?**  
 All developer SDKs (`sdk/app-sdk-py`, `sdk/gmscaffold`, `gmssh-front-sdk`, Go/Python app skeletons), the App Center index (`apps/`), and sample apps (`examples/`) are open source here. The GMSSH desktop client binary is closed-source and available at [gmssh.com/download](https://www.gmssh.com/download).
 
-**When should I choose Enterprise Private Deployment?**  
-Choose it when servers are air-gapped (no internet access) or when compliance policies require the management plane to reside strictly inside your private network. Contact the team via [gmssh.com/private](https://www.gmssh.com/private).
+**When should I choose Private Deployment?**  
+Choose Private Deployment when your servers sit inside an isolated intranet or when your team prefers a self-hosted web entry to connect into Linux servers over SSH without relying on external web services. Learn more at [gmssh.com/private](https://www.gmssh.com/private).
 
 ---
 
