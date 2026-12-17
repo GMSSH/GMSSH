@@ -458,12 +458,7 @@ GMSSH/
 
 | Repository | What it is |
 |---|---|
-| [app_template](https://github.com/GMSSH/app_template) | Micro-app templates — every branch is a complete app (port map, system score, SSH footprint, attack radar, domain toolbox, webmaster toolbox) |
-| [rea](https://github.com/GMSSH/rea) | Reverse Engineer Anything — one MCP for reverse engineering across binaries |
-| [DBStudio](https://github.com/GMSSH/DBStudio) | Web-based MySQL manager for GMSSH (Navicat-like) |
-| [GMClaw](https://github.com/GMSSH/GMClaw) | Personal AI assistant built on the GMSSH ecosystem |
-| [nginx-manager](https://github.com/GMSSH/nginx-manager) | Nginx install/config/monitor tool (Python + SimpleJRPC) |
-| [dock-speed-v8](https://github.com/GMSSH/dock-speed-v8) | Public Docker/GHCR mirror accelerator for Chinese developers |
+| [gm-waf](https://github.com/GMSSH/gm-waf) | **GM WAF** — Free Community Edition Web Application Firewall for host Nginx (~68 MB idle RSS, zero Docker, 84.50% BlazeHTTP detection, native **Web Firewall (WAF)** app in GMSSH App Center) |
 
 ## Contributors
 
