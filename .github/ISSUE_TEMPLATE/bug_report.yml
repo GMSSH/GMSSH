@@ -17,7 +17,7 @@ body:
     id: version
     attributes:
       label: Version & Environment / 版本与系统环境
-      placeholder: "GMSSH v2.0.5 · macOS 15 / Ubuntu 24.04"
+      placeholder: "GMSSH v2.0.13 · macOS 15 / Ubuntu 24.04"
     validations:
       required: true
   - type: textarea
