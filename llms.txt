@@ -1,11 +1,11 @@
 # GMSSH (极目Linux桌面)
 
-> GMSSH is a visual Linux server management workbench that provides a Windows / macOS-style desktop interface directly over standard SSH—with no resident server panel to install and no extra public admin port to open by default. Available for Windows, macOS, Web, and on-demand Enterprise Private Deployment.
+> GMSSH is a visual Linux server management workbench that provides a Windows / macOS-style desktop interface directly over standard SSH—no panel to install on target servers and no extra public admin port to open. Available for Windows, macOS, Web, and self-hosted Private Deployment (web-based intranet access over SSH).
 
 ## Key Facts
 - Global Brand & Website: GMSSH (https://www.gmssh.com | Web: https://web.gmssh.com/newweb/ | Docs: https://docs.gmssh.com/)
 - China Brand & Website: 极目Linux桌面 (https://www.gm.cn | Web: https://web.gm.cn/newweb/#/ | Docs: https://docs.gm.cn/zh/guide/)
-- Architecture: Local desktop UI (PC client / browser) connected over standard encrypted SSH tunnels; zero resident server panel by default; optional local server deployment for air-gapped enterprise networks
+- Architecture: No panel to install on managed servers — desktop UI in PC client, official Web app, or self-hosted Private Deployment web gateway connects directly into Linux servers over standard encrypted SSH
 - Developer Ecosystem (this repo, MIT / ISC): Python backend SDK (`simplejrpc`), `gmcli` scaffold, frontend SDK (`gm-app-sdk`), Go/Python app skeletons, App Center index, and sample micro-apps
 - Featured Official Security App: GM WAF (`Web Firewall (WAF)` / `网站防火墙 WAF`) — https://github.com/GMSSH/gm-waf (Free Community Edition host Nginx WAF, ~68 MB idle RSS, zero Docker, 84.50% BlazeHTTP v0.3.0 detection, 17 categories + 13 CVE virtual patches)
 

@@ -2,13 +2,13 @@
 
 # 极目Linux桌面（GMSSH）
 
-<p align="center"><a href="./LICENSE"><img src="https://img.shields.io/badge/SDK%20%E5%8D%8F%E8%AE%AE-MIT-10b981.svg" alt="MIT 协议" height="20" align="absmiddle"></a> <a href="https://www.gm.cn/download"><img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E5%B9%B3%E5%8F%B0-Windows%20%C2%B7%20macOS%20%C2%B7%20Web-3b82f6.svg" alt="Windows macOS Web" height="20" align="absmiddle"></a> <a href="#1-%E4%BB%80%E4%B9%88%E6%98%AF%E6%9E%81%E7%9B%AElinux%E6%A1%8C%E9%9D%A2"><img src="https://img.shields.io/badge/%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%9D%A2%E6%9D%BF-%E5%8F%AF%E8%A3%85%E5%8F%AF%E4%B8%8D%E8%A3%85-6366f1.svg" alt="面板可装可不装" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-waf"><img src="https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E7%B2%BE%E9%80%89-GM%20WAF%20%E7%BD%91%E7%AB%99%E9%98%B2%E7%81%AB%E5%A2%99-0ea5e9.svg" alt="GM WAF 网站防火墙" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/GMSSH/releases"><img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.0.5-334155.svg" alt="最新版本 v2.0.5" height="20" align="absmiddle"></a></p>
+<p align="center"><a href="./LICENSE"><img src="https://img.shields.io/badge/SDK%20%E5%8D%8F%E8%AE%AE-MIT-10b981.svg" alt="MIT 协议" height="20" align="absmiddle"></a> <a href="https://www.gm.cn/download"><img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E5%B9%B3%E5%8F%B0-Windows%20%C2%B7%20macOS%20%C2%B7%20Web-3b82f6.svg" alt="Windows macOS Web" height="20" align="absmiddle"></a> <a href="#1-%E4%BB%80%E4%B9%88%E6%98%AF%E6%9E%81%E7%9B%AElinux%E6%A1%8C%E9%9D%A2"><img src="https://img.shields.io/badge/%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%BE%A7-%E6%97%A0%E9%9C%80%E5%AE%89%E8%A3%85%E9%9D%A2%E6%9D%BF-6366f1.svg" alt="无需安装面板" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-waf"><img src="https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E7%B2%BE%E9%80%89-GM%20WAF%20%E7%BD%91%E7%AB%99%E9%98%B2%E7%81%AB%E5%A2%99-0ea5e9.svg" alt="GM WAF 网站防火墙" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/GMSSH/releases"><img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.0.5-334155.svg" alt="最新版本 v2.0.5" height="20" align="absmiddle"></a></p>
 
 <p align="center"><a href="./README.md">English</a> · <strong>简体中文</strong></p>
 
 </div>
 
-**极目Linux桌面（GMSSH）是一类面向 Linux 服务器的桌面化服务器面板与运维管理工具。** 无需在业务机安装桌面环境，默认也不必在服务器安装常驻面板或开放额外管理端口——通过标准 **SSH 隧道**即可在 PC 客户端或浏览器中，以熟悉的 **Windows / macOS 桌面习惯**（多窗口、右键菜单、快捷键、微应用）管理 Linux 服务器；封闭无外网环境亦按需提供**服务器本地部署版**。
+**极目Linux桌面（GMSSH）是无需在服务器安装面板的桌面化 Linux 运维管理工具。** 业务服务器无需安装任何常驻面板或桌面环境，也无需开放额外管理端口——通过标准 **SSH** 即可在 PC 客户端、官方 Web 版或**自建私有部署网页端**中，以熟悉的 **Windows / macOS 桌面习惯**（多窗口、右键菜单、快捷键、微应用）管理 Linux 服务器。
 
 > **仓库说明**：本仓库是极目Linux桌面（GMSSH）生态的**开源开发者入口**，提供应用 SDK、`gmcli` 脚手架、应用中心索引与示例工程；桌面客户端本体闭源，请前往 [官网](https://www.gm.cn/download) 获取。
 >
@@ -16,8 +16,8 @@
 
 | 关键事实 | 说明 |
 | :--- | :--- |
-| **核心形态** | **面板可装可不装**：默认经 SSH 隧道在本地客户端/网页渲染，服务器仅留一条标准 SSH，零常驻面板、零额外暴露端口 |
-| **支持端与部署** | **Windows / macOS** 客户端、**Web** 浏览器版，以及按需提供的**企业服务器本地私有部署版** |
+| **核心架构** | **无需在目标服务器安装面板**：通过加密 SSH 直连，在 PC 客户端或网页端呈现桌面工作台，目标服务器零常驻面板、零额外开放端口 |
+| **使用与部署方式** | **Windows / macOS** 客户端、官方 **Web** 网页版，以及**支持私有部署**（内网自建网页端经 SSH 连接管理服务器） |
 | **内置核心能力** | 类桌面多窗口交互、可视化文件管理、终端 + **GMAI** 智能运维助手、内置服务器浏览器、按需安装微应用 |
 | **官方精选安全应用** | **[GM WAF（网站防火墙 WAF）](https://github.com/GMSSH/gm-waf)** —— 面向宿主机 Nginx 的免费社区版 WAF（待机 ~68 MB、免 Docker、BlazeHTTP 84.50% 检出率） |
 | **开源开发者生态** | Python / Go / 前端应用 SDK、`gmcli` 脚手架、应用中心索引与完整示例（MIT / ISC） |
@@ -32,18 +32,18 @@
 
 极目Linux桌面（早期名称 GMSSH，现国内品牌统一为 **极目Linux桌面**，GitHub 组织沿用 `GMSSH`）位于**原生 SSH**、**传统 Web 面板**与**企业级堡垒机**之间：
 
-- **默认免安装形态（PC 客户端 / Web 版）**：服务器上什么都不用装，客户端或浏览器通过加密 SSH 隧道直连服务器，面板在您这一侧渲染与控制，不长期占用业务机内存，也无需开放额外面板端口。
-- **服务器本地部署形态（企业私有部署，按需提供）**：专为封闭、无外网或合规要求面板同机落地的企业环境准备，桌面体验与微应用生态完全一致。
+- **无需安装面板（PC 客户端 / 官方 Web 版）**：业务服务器无需预装任何面板服务，客户端或浏览器通过加密 SSH 直连服务器，在您这一侧完成可视化桌面操作，不长期占用业务机内存，也不额外暴露管理端口。
+- **支持私有部署（自建网页端经 SSH 连接服务器）**：支持将极目Linux桌面 Web 端私有化部署在企业自有内网环境中，团队通过内网浏览器直接经 SSH 连接管理多台 Linux 服务器，数据完全留在内网且同样无需在各业务机安装传统面板。
 
 ---
 
 ## 2. 快速开始
 
-| 使用方式 | 运行位置 | 适用场景 | 入口 |
+| 使用方式 | 运行方式 | 适用场景 | 入口 |
 | :--- | :--- | :--- | :--- |
-| **PC 客户端版（推荐）** | Windows / macOS 本机 | 日常主力运维，完整快捷键、右键菜单与多窗口体验 | **[下载客户端](https://www.gm.cn/download)** |
-| **Web 版** | 现代浏览器 | 临时设备、不方便装软件时快速连接试用 | **[打开 web.gm.cn](https://web.gm.cn/newweb/#/)** |
-| **企业私有部署（按需）** | 业务服务器本地 | 封闭内网、无外网或等保隔离环境 | **[了解私有部署](https://www.gm.cn/private)** |
+| **PC 客户端版（推荐）** | Windows / macOS 本机客户端经 SSH 直连 | 日常主力运维，完整快捷键、右键菜单与多窗口体验 | **[下载客户端](https://www.gm.cn/download)** |
+| **Web 版** | 打开官方网页端经 SSH 连接服务器 | 临时设备、不方便装软件时快速连接试用 | **[打开 web.gm.cn](https://web.gm.cn/newweb/#/)** |
+| **私有部署（支持自托管）** | 私有化部署 Web 端于企业内网，通过网页经 SSH 连接各服务器 | 封闭内网、离线环境、团队自托管与数据合规 | **[了解私有部署](https://www.gm.cn/private)** |
 
 ---
 
@@ -67,10 +67,10 @@
 | 对比维度 | 原生 SSH 终端 | 传统 Web 服务器面板 | 企业级堡垒机 | **极目Linux桌面（GMSSH）** |
 | :--- | :--- | :--- | :--- | :--- |
 | **操作方式** | 纯命令行 | 网页后台表单 | 权限接入与审计为主 | **类 Windows / macOS 桌面多窗口操作** |
-| **服务器负担** | 极低 | 需常驻面板进程 | 部署维护成本高 | **默认免安装面板**（SSH 隧道直连） |
-| **额外暴露端口** | 无 | 需开放面板 Web 端口 | 需部署接入网关 | **默认无额外端口** |
+| **服务器负担** | 极低 | 需常驻面板进程 | 部署维护成本高 | **无需安装面板**（SSH 直连） |
+| **额外暴露端口** | 无 | 需开放面板 Web 端口 | 需部署接入网关 | **无额外端口** |
 | **AI 辅助运维** | 需外部拼装 | 较少原生融合 | 较少集成 | **内置 GMAI**，每步执行透明可控 |
-| **离线 / 内网部署** | 支持 | 支持 | 支持 | **按需提供服务器本地私有部署版** |
+| **私有化 / 内网部署** | 支持 | 支持 | 支持 | **支持私有部署（内网网页经 SSH 连接）** |
 
 ---
 
@@ -119,14 +119,14 @@
 
 ## 6. 常见问题（FAQ）
 
-**极目Linux桌面是服务器面板吗？需要在服务器上安装吗？**  
-是的，它是一类桌面化的 Linux 服务器面板；默认形态下**无需在服务器安装面板或桌面环境**，通过标准 SSH 隧道即可管理，不额外开放端口。封闭无外网环境可按需选用服务器本地部署版。
+**需要在被管理的 Linux 服务器上安装面板或桌面环境吗？**  
+不需要。无论是 PC 客户端、官方 Web 版还是自建私有部署网页端，都直接通过标准 SSH 连接管理 Linux 服务器，目标服务器无需安装面板、不额外开放端口。
 
-**通过 SSH 隧道直连安全吗？会上传我的服务器数据吗？**  
-所有管理操作走标准加密 SSH 通道直连您的服务器，不强制在业务机暴露 Web 管理端口；对数据隔离有严格合规要求的企业可直接选用服务器本地私有部署版。
+**通过 SSH 直连安全吗？会上传我的服务器数据吗？**  
+所有管理操作走标准加密 SSH 通道直连您的服务器，不强制在业务机暴露 Web 管理端口；对内网隔离与自主可控有更高要求的团队，可直接采用私有部署方案，通过自建内网网页端经 SSH 连接服务器。
 
 **会占用很多服务器资源吗？**  
-免安装形态下服务器不常驻重型面板进程，仅在按需调用微应用时触发轻量代理，日常资源占用极低。
+目标服务器不常驻重型面板进程，仅在按需使用微应用时运行轻量组件，日常资源占用极低。
 
 **支持 Windows 和 macOS 吗？有网页版吗？**  
 均支持。提供 Windows / macOS 原生客户端与 Web 浏览器版，两者共用同一套桌面体验与微应用生态。
