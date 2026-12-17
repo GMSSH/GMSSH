@@ -485,12 +485,7 @@ GMSSH/
 
 | 仓库 | 是什么 |
 |---|---|
-| [app_template](https://github.com/GMSSH/app_template) | 微应用模板 —— 每个分支是一个完整应用（端口地图/系统跑分/SSH足迹/攻击雷达/域名工具箱/站长工具箱） |
-| [rea](https://github.com/GMSSH/rea) | 逆向工程 MCP「Reverse Engineer Anything」 |
-| [DBStudio](https://github.com/GMSSH/DBStudio) | GMSSH 的 MySQL 管理应用（类 Navicat） |
-| [GMClaw](https://github.com/GMSSH/GMClaw) | GMSSH 生态个人 AI 助手 |
-| [nginx-manager](https://github.com/GMSSH/nginx-manager) | Nginx 安装/配置/监控工具（Python + SimpleJRPC） |
-| [dock-speed-v8](https://github.com/GMSSH/dock-speed-v8) | 公益 Docker/GHCR 镜像加速站 |
+| [gm-waf](https://github.com/GMSSH/gm-waf) | **GM WAF** —— 面向宿主机 Nginx 的免费社区版 Web 应用防火墙（待机 ~68 MB、免 Docker、BlazeHTTP 84.50% 检出率，极目Linux桌面应用中心原生「**网站防火墙 WAF**」应用） |
 
 ## 贡献者
 

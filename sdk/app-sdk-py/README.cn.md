@@ -451,4 +451,4 @@ app.middleware(CustomMiddleware())
 
 在 [Gitee](https://gitee.com/gmssh_1/simplerpc.git) 提交 issue / fork 项目。
 
-在 [GitHub](https://github.com/GMSSH/app-sdk-py.git) 提交 issue / fork 项目。
+在 [GitHub](https://github.com/GMSSH/GMSSH/tree/main/sdk/app-sdk-py) 提交 issue / fork 项目。
