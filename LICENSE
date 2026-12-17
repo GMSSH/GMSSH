@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2025-2026 GMSSH Team (https://www.gmssh.com | https://www.gm.cn)
+Copyright (c) 2025-2026 GMSSH Team
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Note: This license governs the developer SDKs, scaffolds, documentation, and
-example projects in this repository unless a subdirectory specifies its own
-LICENSE file (such as `apps/LICENSE` or `gmssh-front-sdk/package.json`).
-The GMSSH desktop client binary distributed via https://www.gmssh.com and
-https://www.gm.cn is closed-source software governed by its separate terms.
