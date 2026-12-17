@@ -1,0 +1,29 @@
+name: Bug Report / 问题反馈
+description: Report a bug in GMSSH client, Web edition, or developer SDKs / 上报客户端、Web 版或开发者 SDK 缺陷
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component / 所属模块
+      options:
+        - PC Client (Windows / macOS)
+        - Web Edition
+        - Enterprise Private Deployment
+        - Developer SDK / gmcli / Examples
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version & Environment / 版本与系统环境
+      placeholder: "GMSSH v2.0.5 · macOS 15 / Ubuntu 24.04"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Bug & Steps to Reproduce / 问题描述与复现步骤
+      description: Redact any private SSH keys, passwords, or sensitive server IPs.
+    validations:
+      required: true

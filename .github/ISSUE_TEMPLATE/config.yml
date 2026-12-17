@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability (Private) / 安全漏洞私密上报
+    url: https://github.com/GMSSH/GMSSH/security/advisories/new
+    about: Report security issues privately instead of opening a public issue. / 私密上报安全漏洞，切勿公开提交。
+  - name: GM WAF Issues / 网站防火墙 WAF 反馈
+    url: https://github.com/GMSSH/gm-waf/issues
+    about: Issues, false positives, or feature requests for GM WAF (Web Firewall). / 网站防火墙 WAF 的问题与误报反馈。
+  - name: Community Hub / 功能建议社区
+    url: https://hub.gm.cn/
+    about: Vote on product roadmap ideas and community discussions. / 参与产品路线图投票与社区交流。
