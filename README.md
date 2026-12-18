@@ -8,7 +8,7 @@
 
 </div>
 
-**GMSSH** is a visual Linux server management workbench that delivers a **Windows / macOS-style desktop UI directly over standard SSH**—**no panel to install on your target servers** and **no extra management ports to open**. Manage files, terminals, containers, Nginx, databases, and security apps from PC client, browser, or a self-hosted private deployment inside your own network.
+**GMSSH** is a visual Linux server management workbench—pioneering the **panel-free desktop-over-SSH** architecture (R&D started in **2024**, first public launch in **June 2025**). It delivers a **Windows / macOS-style desktop UI directly over standard SSH**—**no heavy web panel to install on target servers** and **no extra public management ports to open**. High-speed file transfer, terminals, built-in browser, and **CLI-First** micro-apps (natively callable by **GMAI**) all run over encrypted SSH intranet tunnel forwarding to a lightweight loopback-only local agent (`GA`), accessible from PC client, Web edition, or a self-hosted Private Deployment inside your own network.
 
 > **Repository Scope**: This repository hosts the open-source **GMSSH developer ecosystem**—App SDKs (Python / Go / Frontend), the `gmcli` scaffold, App Center index, and sample apps. The GMSSH desktop client itself is closed-source; download it from [gmssh.com](https://www.gmssh.com/download).
 >
@@ -16,9 +16,9 @@
 
 | Key Facts | Details |
 | :--- | :--- |
-| **Core Model** | **No panel to install on target servers**: desktop UI rendered in PC client or browser over encrypted **SSH**, zero resident panel daemon or extra exposed port |
+| **Core Architecture** | **Panel-free SSH tunnel** (pioneered in 2024, launched Jun 2025): encrypted SSH intranet tunnel forwards to a lightweight loopback-only local agent (**GA**) — zero heavy panel, zero extra public port |
 | **Platforms & Deployment** | Native **Windows / macOS** client, **Web** edition, and self-hosted **Private Deployment** (web-based intranet access over SSH) |
-| **Built-in Capabilities** | Multi-window desktop, visual SFTP file manager, terminal + **GMAI** ops assistant, server browser, on-demand micro-apps |
+| **Built-in Capabilities** | Multi-window desktop, high-speed tunnel file transfer & inline editor, terminal + **GMAI** natively calling **CLI-First** micro-apps, server browser |
 | **Official Security App** | **[GM WAF (`Web Firewall (WAF)`)](https://github.com/GMSSH/gm-waf)** — Host Nginx WAF (`~68 MB` idle RSS, zero Docker, `84.50%` BlazeHTTP detection) |
 | **Developer Ecosystem** | Open-source SDKs (`simplejrpc`, `gmcli`, `gm-app-sdk`, Go/Python skeletons) under MIT / ISC |
 
@@ -30,9 +30,16 @@
 
 ## 1. What is GMSSH?
 
-GMSSH bridges the gap between **raw SSH terminals** (lightweight, zero footprint, CLI-only) and **traditional web panels** (visual UI, but force you to install a heavy resident daemon and expose an admin port on every server).
+GMSSH bridges the gap between **raw SSH terminals** (lightweight, zero footprint, CLI-only) and **traditional web panels** (visual UI, but force you to install a heavy resident panel and expose an admin port on every server). **Pioneered in 2024 and first launched publicly in June 2025**, GMSSH brings desktop-native Linux operations to your PC client, browser, or private intranet without exposing new ports on managed hosts.
 
-- **PC Client & Web Edition**: Connect straight over your existing SSH port from your desktop app or browser—nothing to install on target servers and no extra admin port exposed.
+### How It Works — SSH Tunnel + Loopback-Only `GA` + CLI-First Apps
+
+<p align="center">
+  <img src="./docs/images/architecture-en.svg" alt="GMSSH Panel-Free SSH Tunnel and CLI-First Architecture" width="100%" />
+</p>
+
+- **Encrypted SSH Tunnel & Lightweight Local Agent (`GA`)**: High-speed file transfer (without SFTP), interactive terminals, built-in server browser, and app RPCs all travel over an encrypted SSH intranet tunnel to a lightweight loopback-only agent (`GA`, zero public listening port)—similar in spirit to VS Code Remote-SSH, keeping managed servers free of heavy web panels and extra exposed ports.
+- **CLI-First Micro-Apps for Both Humans & GMAI**: Every micro-app (including **GM WAF**'s 50+ CLI actions) exposes a standardized CLI interface, so the desktop UI and **GMAI** share one transparent, auditable execution layer.
 - **Private Deployment (Self-Hosted Web Access)**: Deploy the GMSSH web entry inside your own intranet or air-gapped network, then open it in your browser to connect into your Linux servers over SSH—keeping all traffic strictly internal while still requiring no panel on managed servers.
 
 ---
@@ -51,9 +58,9 @@ GMSSH bridges the gap between **raw SSH terminals** (lightweight, zero footprint
 
 ### Desktop-Native Linux Operations
 - **Multi-Host Organization**: Group servers by environment/project, switch across hosts cleanly, and keep SSH credentials under your control.
-- **Desktop UX**: Familiar Windows/macOS paradigm—desktop icons, multi-window multitasking, right-click menus, drag-and-drop file management, code editing, and a built-in server-side browser.
-- **GMAI Operations Assistant**: Context-aware AI right beside your terminal to explain commands, analyze logs, troubleshoot services, and execute approved tasks with full step-by-step visibility.
-- **On-Demand Micro-Apps**: Install tools from the App Center only when you need them (Nginx, databases, Docker, firewalls) and remove them cleanly without bloating idle RAM.
+- **Desktop UX & Tunnel File Transfer**: Familiar Windows/macOS paradigm—desktop icons, multi-window multitasking, right-click menus, high-speed SSH-tunnel file transfer (no SFTP overhead), inline code editing, and a built-in server-side browser.
+- **GMAI & CLI-First Micro-Apps**: All micro-apps (Nginx, databases, Docker, firewalls) expose standardized CLI interfaces natively callable by **GMAI**—explain commands, analyze logs, troubleshoot services, and execute approved operations with full step-by-step visibility.
+- **On-Demand Ecosystem**: Install micro-apps from the App Center only when you need them and remove them cleanly without bloating idle server memory.
 
 ### Featured Official App — GM WAF (`Web Firewall (WAF)`)
 > **[github.com/GMSSH/gm-waf](https://github.com/GMSSH/gm-waf)** · 1-Click Install in GMSSH App Center (search **Web Firewall (WAF)**)
@@ -67,9 +74,9 @@ GMSSH's flagship security app attaches directly to your existing host Nginx with
 | Dimension | Native SSH | Traditional Web Panels | Enterprise Bastion Hosts | **GMSSH** |
 | :--- | :--- | :--- | :--- | :--- |
 | **Visual Operations** | CLI only | Visual web UI | Access & audit focus | **Windows / macOS-style desktop UI** |
-| **Server Footprint** | Minimal | Resident panel + exposed port | Centralized heavy deployment | **Zero panel install** (direct SSH) |
+| **Server Footprint** | Minimal | Resident panel + exposed port | Centralized heavy deployment | **Zero heavy panel** (loopback-only `GA` via SSH tunnel) |
 | **Extra Public Port** | None | Required (`:8888`, etc.) | Required | **None** |
-| **AI Assistance** | External tools | Limited / bolted-on | Rarely integrated | **Built-in GMAI** with visible command execution |
+| **AI Assistance** | External tools | Limited / bolted-on | Rarely integrated | **Built-in GMAI** natively calling CLI-First apps |
 | **Private / Intranet Deployment** | Yes | Yes | Yes | **Supported (self-hosted web access over SSH)** |
 
 ---
@@ -90,7 +97,7 @@ GMSSH's flagship security app attaches directly to your existing host Nginx with
   <tr>
     <td width="50%" align="center">
       <img src="https://github.com/user-attachments/assets/133623af-d9e3-479d-a4e4-1248a724f277" alt="File Management" />
-      <br /><sub><b>Visual File Manager</b> — Drag-and-drop SFTP & inline editing</sub>
+      <br /><sub><b>Visual File Manager</b> — High-speed tunnel transfer & inline editing</sub>
     </td>
     <td width="50%" align="center">
       <img src="https://github.com/user-attachments/assets/b44e125d-2f9e-4b98-8c12-aa38604ac8fe" alt="Application Center" />
@@ -120,7 +127,7 @@ GMSSH's flagship security app attaches directly to your existing host Nginx with
 ## 6. FAQ
 
 **Do I need to install a panel or desktop environment on my Linux server?**  
-No. GMSSH connects over standard SSH from the PC client, Web edition, or your self-hosted private web deployment—no panel or desktop environment needs to be installed on managed Linux servers.
+No. GMSSH connects over standard SSH from the PC client, Web edition, or your self-hosted private web deployment. Traffic is forwarded over an encrypted SSH tunnel to a lightweight loopback-only local agent (`GA`, zero public port)—no heavy web panel or desktop environment is installed on managed Linux servers.
 
 **Is SSH direct-connect safe? Is my server data uploaded?**  
 Traffic runs over standard encrypted SSH directly between your client/gateway and your server. Credentials and operational data stay under your control; for strict intranet isolation, self-host the Private Deployment edition inside your own network.
