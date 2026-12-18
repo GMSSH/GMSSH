@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Display', 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+    <linearGradient id="tunnel-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <filter id="card-shadow" x="-6%" y="-6%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.045"/>
+    </filter>
+  </defs>
+
+  <!-- Pure White Canvas -->
+  <rect width="1200" height="680" fill="#FFFFFF"/>
+
+  <!-- Subtle Dot Grid Background -->
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="0.85" fill="#E2E8F0"/>
+  </pattern>
+  <rect x="24" y="96" width="1152" height="556" rx="16" fill="url(#dots)" opacity="0.55"/>
+
+  <!-- Header -->
+  <g transform="translate(40, 28)">
+    <!-- Official GMSSH Brand Mark (#4664FF) -->
+    <g transform="translate(0, 3) scale(0.0390625)">
+      <path d="M698.981 1024H325.019C145.302 1024 0 878.698 0 698.981V325.019C0 145.302 145.302 0 325.019 0H698.981C878.698 0 1024 145.302 1024 325.019V698.981C1024 878.698 878.698 1024 698.981 1024Z" fill="#4664FF"/>
+      <path d="M635.265 381.357L573.324 481.995L436.113 426.178L367.885 622.598C281.72 576.717 226.344 506.499 226.344 506.499C253.529 468.459 311.755 394.725 482.912 348.927C685.975 294.701 923.488 463.185 923.488 463.185C852.773 359.923 733.109 267.574 520.965 273.016C286.917 278.988 96.7336 501.168 96.7336 501.168C96.7336 501.168 238.163 745.675 526.441 751.117C814.72 756.559 899.544 528.602 899.544 528.602C758.115 409.07 638.394 376.11 638.394 376.11C637.203 377.766 636.156 379.522 635.265 381.357ZM738.641 541.022C738.641 541.022 676.504 658.824 516.439 661.335C483.913 661.732 451.564 656.491 420.83 645.846L477.268 538.538L609.505 592.206L672.899 488.302C699.609 498.933 722.531 517.291 738.725 541.022H738.641Z" fill="#FFFFFF"/>
+    </g>
+    <text x="50" y="23" fill="#0F172A" font-size="19" font-weight="700" letter-spacing="-0.3">GMSSH — Zero-Panel SSH Tunnel &amp; CLI-First Architecture</text>
+    <text x="50" y="43" fill="#64748B" font-size="11.8">No heavy web panel · SSH tunnel forwarding to lightweight local GA agent · CLI-first apps built for GMAI</text>
+
+    <!-- Pioneer Timeline Pill -->
+    <rect x="668" y="6" width="452" height="34" rx="17" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+    <circle cx="687" cy="23" r="4.5" fill="#4F46E5"/>
+    <text x="699" y="27.2" fill="#3730A3" font-size="11.2" font-weight="600">Pioneered Zero-Panel SSH Desktop · Est. 2024 · Public Launch Jun 2025</text>
+  </g>
+
+  <!-- Subtle Header Divider -->
+  <line x1="40" y1="86" x2="1160" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- ==================== COLUMN 1: ACCESS / CLIENT LAYER ==================== -->
+  <g transform="translate(40, 108)">
+    <rect width="318" height="412" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2" filter="url(#card-shadow)"/>
+    <rect x="16" y="14" width="6" height="18" rx="3" fill="#2563EB"/>
+    <text x="30" y="28" fill="#0F172A" font-size="13.5" font-weight="700">Client &amp; Web Access Layer</text>
+    <text x="30" y="46" fill="#64748B" font-size="11">UI runs on your side · Multi-window · Shortcuts</text>
+
+    <!-- Card 1: PC Client -->
+    <g transform="translate(16, 64)">
+      <rect width="286" height="96" rx="11" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.2"/>
+      <rect x="14" y="14" width="32" height="32" rx="8" fill="#EFF6FF"/>
+      <rect x="21" y="21" width="18" height="13" rx="2" fill="none" stroke="#2563EB" stroke-width="1.8"/>
+      <line x1="25" y1="38" x2="35" y2="38" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="56" y="28" fill="#0F172A" font-size="12.8" font-weight="700">Native PC Client (Recommended)</text>
+      <text x="56" y="45" fill="#64748B" font-size="11">Windows &amp; macOS · Local rendering</text>
+      <rect x="14" y="60" width="96" height="22" rx="6" fill="#EFF6FF"/>
+      <text x="62" y="75" text-anchor="middle" fill="#1D4ED8" font-size="10.2" font-weight="600">SSH Tunnel</text>
+      <rect x="118" y="60" width="116" height="22" rx="6" fill="#F1F5F9"/>
+      <text x="176" y="75" text-anchor="middle" fill="#475569" font-size="10.2">Multi-Host Workspace</text>
+    </g>
+
+    <!-- Card 2: Official Web -->
+    <g transform="translate(16, 174)">
+      <rect width="286" height="96" rx="11" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+      <rect x="14" y="14" width="32" height="32" rx="8" fill="#F0F9FF"/>
+      <circle cx="30" cy="30" r="9" fill="none" stroke="#0284C7" stroke-width="1.7"/>
+      <ellipse cx="30" cy="30" rx="4.2" ry="9" fill="none" stroke="#0284C7" stroke-width="1.3"/>
+      <line x1="21" y1="30" x2="39" y2="30" stroke="#0284C7" stroke-width="1.3"/>
+      <text x="56" y="28" fill="#0F172A" font-size="12.8" font-weight="700">Official Web Edition</text>
+      <text x="56" y="45" fill="#64748B" font-size="11">web.gmssh.com · Zero local install</text>
+      <rect x="14" y="60" width="96" height="22" rx="6" fill="#F0F9FF"/>
+      <text x="62" y="75" text-anchor="middle" fill="#0369A1" font-size="10.2" font-weight="600">Instant Browser</text>
+      <rect x="118" y="60" width="104" height="22" rx="6" fill="#F1F5F9"/>
+      <text x="170" y="75" text-anchor="middle" fill="#475569" font-size="10.2">Any Device Access</text>
+    </g>
+
+    <!-- Card 3: Private Deployment -->
+    <g transform="translate(16, 284)">
+      <rect width="286" height="110" rx="11" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.3"/>
+      <rect x="14" y="14" width="32" height="32" rx="8" fill="#ECFDF5"/>
+      <path d="M30 20 L38 23.5 V29.5 C38 34.5 34.5 38.2 30 39.5 C25.5 38.2 22 34.5 22 29.5 V23.5 Z" fill="none" stroke="#059669" stroke-width="1.8"/>
+      <text x="56" y="28" fill="#0F172A" font-size="12.8" font-weight="700">Private Deployment Web</text>
+      <text x="56" y="45" fill="#047857" font-size="10.8" font-weight="500">Self-hosted in intranet · Web over SSH</text>
+      <text x="14" y="69" fill="#475569" font-size="10.5">• Traffic stays 100% inside private networks</text>
+      <text x="14" y="88" fill="#475569" font-size="10.5">• Still zero heavy web panel on target servers</text>
+    </g>
+  </g>
+
+  <!-- Arrows: Column 1 -> Column 2 -->
+  <line x1="358" y1="220" x2="404" y2="220" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <line x1="358" y1="330" x2="404" y2="330" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <line x1="358" y1="446" x2="404" y2="446" stroke="#059669" stroke-width="2" marker-end="url(#arrow-emerald)"/>
+
+  <!-- ==================== COLUMN 2: SSH TUNNEL FORWARDING BOUNDARY ==================== -->
+  <g transform="translate(412, 108)">
+    <rect width="232" height="412" rx="14" fill="url(#tunnel-grad)" stroke="#93C5FD" stroke-width="1.5" filter="url(#card-shadow)"/>
+
+    <!-- Lock Icon Badge -->
+    <circle cx="116" cy="54" r="24" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+    <rect x="107" y="51" width="18" height="14" rx="3" fill="none" stroke="#2563EB" stroke-width="2"/>
+    <path d="M111 51 V46 A5 5 0 0 1 121 46 V51" fill="none" stroke="#2563EB" stroke-width="2"/>
+
+    <text x="116" y="102" text-anchor="middle" fill="#0F172A" font-size="13.8" font-weight="700">SSH Tunnel Forwarding</text>
+    <text x="116" y="121" text-anchor="middle" fill="#3B82F6" font-size="11" font-weight="600">Standard SSH Port (Encrypted)</text>
+
+    <!-- Dashed boundary divider -->
+    <line x1="22" y1="140" x2="210" y2="140" stroke="#BFDBFE" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Key Guarantee Pills -->
+    <g transform="translate(18, 156)">
+      <rect width="196" height="52" rx="10" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1"/>
+      <text x="98" y="22" text-anchor="middle" fill="#1E3A8A" font-size="11.8" font-weight="700">No Heavy Web Panel</text>
+      <text x="98" y="40" text-anchor="middle" fill="#64748B" font-size="10.2">Zero panel stack to maintain</text>
+    </g>
+
+    <g transform="translate(18, 220)">
+      <rect width="196" height="52" rx="10" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1"/>
+      <text x="98" y="22" text-anchor="middle" fill="#1E3A8A" font-size="11.8" font-weight="700">Zero Extra Public Ports</text>
+      <text x="98" y="40" text-anchor="middle" fill="#64748B" font-size="10.2">Loopback-only tunnel forwarding</text>
+    </g>
+
+    <g transform="translate(18, 284)">
+      <rect width="196" height="52" rx="10" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1"/>
+      <text x="98" y="22" text-anchor="middle" fill="#1E3A8A" font-size="11.8" font-weight="700">Unified Tunnel Transport</text>
+      <text x="98" y="40" text-anchor="middle" fill="#64748B" font-size="10.2">Fast files · Shell · CLI RPC</text>
+    </g>
+
+    <!-- Bottom Pill -->
+    <rect x="24" y="356" width="184" height="34" rx="17" fill="#2563EB"/>
+    <text x="116" y="377" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="600">Minimal Attack Surface</text>
+  </g>
+
+  <!-- Arrows: Column 2 -> Column 3 -->
+  <line x1="644" y1="226" x2="692" y2="226" stroke="#4F46E5" stroke-width="2.2" marker-end="url(#arrow-indigo)"/>
+  <line x1="644" y1="406" x2="692" y2="406" stroke="#4F46E5" stroke-width="2.2" marker-end="url(#arrow-indigo)"/>
+
+  <!-- ==================== COLUMN 3: MANAGED LINUX SERVER LAYER ==================== -->
+  <g transform="translate(700, 108)">
+    <rect width="460" height="412" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2" filter="url(#card-shadow)"/>
+    <rect x="16" y="14" width="6" height="18" rx="3" fill="#4F46E5"/>
+    <text x="30" y="28" fill="#0F172A" font-size="13.5" font-weight="700">Managed Linux Server (Lightweight GA + CLI Apps)</text>
+    <text x="30" y="46" fill="#64748B" font-size="11">Any standard Linux distro · GA binds loopback-only via SSH tunnel</text>
+
+    <!-- Block A: Lightweight Agent GA -->
+    <g transform="translate(16, 62)">
+      <rect width="428" height="128" rx="11" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+      <text x="16" y="24" fill="#0F172A" font-size="12.5" font-weight="700">Lightweight Local Agent GA (Zero Public Port)</text>
+
+      <!-- 4 Mini Capability Chips -->
+      <rect x="16" y="38" width="192" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="112" y="59" text-anchor="middle" fill="#334155" font-size="10.8" font-weight="600">High-Speed Tunnel File Transfer</text>
+
+      <rect x="220" y="38" width="192" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="316" y="59" text-anchor="middle" fill="#334155" font-size="10.8" font-weight="600">Shell Terminal &amp; Live Metrics</text>
+
+      <rect x="16" y="80" width="192" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="112" y="101" text-anchor="middle" fill="#334155" font-size="10.8" font-weight="600">Built-in Server Browser</text>
+
+      <rect x="220" y="80" width="192" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="316" y="101" text-anchor="middle" fill="#334155" font-size="10.8" font-weight="600">Unified CLI Dispatch &amp; Isolation</text>
+    </g>
+
+    <!-- Block B: CLI-First Micro-Apps -->
+    <g transform="translate(16, 204)">
+      <rect width="428" height="192" rx="11" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.3"/>
+      <text x="16" y="24" fill="#0F172A" font-size="12.5" font-weight="700">CLI-First Micro-Apps (Shared by Desktop UI &amp; GMAI)</text>
+      <text x="16" y="42" fill="#4F46E5" font-size="10.5" font-weight="500">Every app exposes clean CLI commands for GMAI automation · On-demand</text>
+
+      <!-- Featured App: GM WAF -->
+      <rect x="16" y="56" width="396" height="58" rx="9" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.2"/>
+      <circle cx="32" cy="76" r="5" fill="#4F46E5"/>
+      <text x="44" y="80" fill="#1E1B4B" font-size="12" font-weight="700">Featured CLI App: Web Firewall (GM WAF)</text>
+      <text x="28" y="101" fill="#4338CA" font-size="10">Host Nginx · 50+ CLI Actions · ~68 MB Idle · 84.50% Detection</text>
+
+      <!-- Other Micro-Apps Row -->
+      <rect x="16" y="128" width="92" height="46" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="62" y="149" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="600">Nginx</text>
+      <text x="62" y="164" text-anchor="middle" fill="#64748B" font-size="9.6">CLI + Desktop</text>
+
+      <rect x="117" y="128" width="92" height="46" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="163" y="149" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="600">Databases</text>
+      <text x="163" y="164" text-anchor="middle" fill="#64748B" font-size="9.6">MySQL · Redis</text>
+
+      <rect x="218" y="128" width="92" height="46" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="264" y="149" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="600">Docker</text>
+      <text x="264" y="164" text-anchor="middle" fill="#64748B" font-size="9.6">Containers</text>
+
+      <rect x="319" y="128" width="93" height="46" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="365" y="149" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="600">Custom Apps</text>
+      <text x="365" y="164" text-anchor="middle" fill="#64748B" font-size="9.6">Open SDKs</text>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM BAR: GMAI + SDK + TIMELINE ==================== -->
+  <g transform="translate(40, 540)">
+    <!-- Card 1: GMAI -->
+    <rect x="0" y="0" width="362" height="96" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#card-shadow)"/>
+    <circle cx="22" cy="26" r="5" fill="#4F46E5"/>
+    <text x="34" y="30" fill="#0F172A" font-size="12.8" font-weight="700">GMAI Native CLI Orchestration</text>
+    <text x="20" y="54" fill="#475569" font-size="11">Directly invokes every app's CLI for diagnostics &amp; ops</text>
+    <text x="20" y="75" fill="#64748B" font-size="10.5">Humans &amp; AI share one CLI layer — transparent &amp; auditable</text>
+
+    <!-- Card 2: Open SDK -->
+    <rect x="379" y="0" width="362" height="96" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#card-shadow)"/>
+    <circle cx="401" cy="26" r="5" fill="#059669"/>
+    <text x="413" y="30" fill="#0F172A" font-size="12.8" font-weight="700">Open Micro-App SDKs (MIT / ISC)</text>
+    <text x="399" y="54" fill="#475569" font-size="11">Python / Go skeletons · gm-app-sdk · gmcli</text>
+    <text x="399" y="75" fill="#64748B" font-size="10.5">Build apps ready for both desktop UI &amp; GMAI in minutes</text>
+
+    <!-- Card 3: Pioneer Milestones -->
+    <rect x="758" y="0" width="362" height="96" rx="12" fill="#F8FAFC" stroke="#C7D2FE" stroke-width="1.2" filter="url(#card-shadow)"/>
+    <circle cx="780" cy="26" r="5" fill="#2563EB"/>
+    <text x="792" y="30" fill="#0F172A" font-size="12.8" font-weight="700">Architecture Pioneer Timeline</text>
+    <text x="778" y="54" fill="#334155" font-size="10.8" font-weight="600">2024 Architecture R&amp;D → Jun 2025 First Public Launch</text>
+    <text x="778" y="75" fill="#64748B" font-size="10.5">Evolved to CLI-First + GMAI · v2.0.13 · gmssh.com</text>
+  </g>
+</svg>

@@ -5,7 +5,8 @@
 ## Key Facts
 - Global Brand & Website: GMSSH (https://www.gmssh.com | Web: https://web.gmssh.com/newweb/ | Docs: https://docs.gmssh.com/)
 - China Brand & Website: 极目Linux桌面 (https://www.gm.cn | Web: https://web.gm.cn/newweb/#/ | Docs: https://docs.gm.cn/zh/guide/)
-- Architecture: No panel to install on managed servers — desktop UI in PC client, official Web app, or self-hosted Private Deployment web gateway connects directly into Linux servers over standard encrypted SSH
+- Latest Release: v2.0.13 (Panel-free SSH desktop architecture pioneered in 2024, first launched publicly in June 2025)
+- Architecture: No heavy web panel on managed servers — desktop UI in PC client, official Web app, or self-hosted Private Deployment web gateway forwards traffic over an encrypted SSH intranet tunnel to a lightweight loopback-only local agent (`GA`, zero extra public port). High-speed file transfer runs over the SSH tunnel (not SFTP), and all micro-apps expose standardized CLI-First interfaces natively callable by GMAI.
 - Developer Ecosystem (this repo, MIT / ISC): Python backend SDK (`simplejrpc`), `gmcli` scaffold, frontend SDK (`gm-app-sdk`), Go/Python app skeletons, App Center index, and sample micro-apps
 - Featured Official Security App: GM WAF (`Web Firewall (WAF)` / `网站防火墙 WAF`) — https://github.com/GMSSH/gm-waf (Free Community Edition host Nginx WAF, ~68 MB idle RSS, zero Docker, 84.50% BlazeHTTP v0.3.0 detection, 17 categories + 13 CVE virtual patches)
 
@@ -13,6 +14,7 @@
 - English README: README.md
 - Chinese README: README.cn.md
 - App Center Index: apps/README.en.md / apps/README.md
+- Architecture Diagrams: docs/images/architecture-en.svg (EN) / docs/images/architecture-zh.svg (ZH)
 - Official WAF Repository: https://github.com/GMSSH/gm-waf
 - Security Policy: SECURITY.md
 - License: LICENSE

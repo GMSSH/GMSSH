@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Inter', sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+    <linearGradient id="tunnel-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <filter id="card-shadow" x="-6%" y="-6%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.045"/>
+    </filter>
+  </defs>
+
+  <!-- Pure White Canvas -->
+  <rect width="1200" height="680" fill="#FFFFFF"/>
+
+  <!-- Subtle Dot Grid Background -->
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="0.85" fill="#E2E8F0"/>
+  </pattern>
+  <rect x="24" y="96" width="1152" height="556" rx="16" fill="url(#dots)" opacity="0.55"/>
+
+  <!-- Header -->
+  <g transform="translate(40, 28)">
+    <!-- Official GMSSH Brand Mark (#4664FF) -->
+    <g transform="translate(0, 3) scale(0.0390625)">
+      <path d="M698.981 1024H325.019C145.302 1024 0 878.698 0 698.981V325.019C0 145.302 145.302 0 325.019 0H698.981C878.698 0 1024 145.302 1024 325.019V698.981C1024 878.698 878.698 1024 698.981 1024Z" fill="#4664FF"/>
+      <path d="M635.265 381.357L573.324 481.995L436.113 426.178L367.885 622.598C281.72 576.717 226.344 506.499 226.344 506.499C253.529 468.459 311.755 394.725 482.912 348.927C685.975 294.701 923.488 463.185 923.488 463.185C852.773 359.923 733.109 267.574 520.965 273.016C286.917 278.988 96.7336 501.168 96.7336 501.168C96.7336 501.168 238.163 745.675 526.441 751.117C814.72 756.559 899.544 528.602 899.544 528.602C758.115 409.07 638.394 376.11 638.394 376.11C637.203 377.766 636.156 379.522 635.265 381.357ZM738.641 541.022C738.641 541.022 676.504 658.824 516.439 661.335C483.913 661.732 451.564 656.491 420.83 645.846L477.268 538.538L609.505 592.206L672.899 488.302C699.609 498.933 722.531 517.291 738.725 541.022H738.641Z" fill="#FFFFFF"/>
+    </g>
+    <text x="50" y="23" fill="#0F172A" font-size="19.5" font-weight="700" letter-spacing="-0.2">极目Linux桌面（GMSSH）无面板 SSH 隧道与 CLI-First 架构</text>
+    <text x="50" y="43" fill="#64748B" font-size="12.2">无需安装重型 Web 面板 · SSH 加密隧道转发至轻量本地代理 GA · 全应用 CLI 架构原生供 GMAI 调用</text>
+
+    <!-- Pioneer Timeline Pill -->
+    <rect x="738" y="6" width="382" height="34" rx="17" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+    <circle cx="757" cy="23" r="4.5" fill="#4F46E5"/>
+    <text x="769" y="27.5" fill="#3730A3" font-size="12" font-weight="600">业内首创架构 · 2024 立项研发 · 2025.06 首次公开亮相</text>
+  </g>
+
+  <!-- Subtle Header Divider -->
+  <line x1="40" y1="86" x2="1160" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- ==================== COLUMN 1: ACCESS / CLIENT LAYER ==================== -->
+  <g transform="translate(40, 108)">
+    <rect width="318" height="412" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2" filter="url(#card-shadow)"/>
+    <rect x="16" y="14" width="6" height="18" rx="3" fill="#2563EB"/>
+    <text x="30" y="28" fill="#0F172A" font-size="13.5" font-weight="700">多端桌面交互层（界面在你这一侧）</text>
+    <text x="30" y="46" fill="#64748B" font-size="11">多窗口 · 右键菜单 · 快捷键 · 统一桌面体验</text>
+
+    <!-- Card 1: PC Client -->
+    <g transform="translate(16, 64)">
+      <rect width="286" height="96" rx="11" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.2"/>
+      <rect x="14" y="14" width="32" height="32" rx="8" fill="#EFF6FF"/>
+      <rect x="21" y="21" width="18" height="13" rx="2" fill="none" stroke="#2563EB" stroke-width="1.8"/>
+      <line x1="25" y1="38" x2="35" y2="38" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="56" y="28" fill="#0F172A" font-size="13" font-weight="700">PC 原生客户端（推荐）</text>
+      <text x="56" y="45" fill="#64748B" font-size="11">Windows / macOS · 本机渲染</text>
+      <rect x="14" y="60" width="90" height="22" rx="6" fill="#EFF6FF"/>
+      <text x="59" y="75" text-anchor="middle" fill="#1D4ED8" font-size="10.5" font-weight="600">SSH 隧道直连</text>
+      <rect x="112" y="60" width="94" height="22" rx="6" fill="#F1F5F9"/>
+      <text x="159" y="75" text-anchor="middle" fill="#475569" font-size="10.5">多机分组与快捷键</text>
+    </g>
+
+    <!-- Card 2: Official Web -->
+    <g transform="translate(16, 174)">
+      <rect width="286" height="96" rx="11" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+      <rect x="14" y="14" width="32" height="32" rx="8" fill="#F0F9FF"/>
+      <circle cx="30" cy="30" r="9" fill="none" stroke="#0284C7" stroke-width="1.7"/>
+      <ellipse cx="30" cy="30" rx="4.2" ry="9" fill="none" stroke="#0284C7" stroke-width="1.3"/>
+      <line x1="21" y1="30" x2="39" y2="30" stroke="#0284C7" stroke-width="1.3"/>
+      <text x="56" y="28" fill="#0F172A" font-size="13" font-weight="700">官方 Web 网页版</text>
+      <text x="56" y="45" fill="#64748B" font-size="11">web.gm.cn · 打开浏览器即用</text>
+      <rect x="14" y="60" width="96" height="22" rx="6" fill="#F0F9FF"/>
+      <text x="62" y="75" text-anchor="middle" fill="#0369A1" font-size="10.5" font-weight="600">免装客户端试用</text>
+      <rect x="118" y="60" width="86" height="22" rx="6" fill="#F1F5F9"/>
+      <text x="161" y="75" text-anchor="middle" fill="#475569" font-size="10.5">跨设备随时接入</text>
+    </g>
+
+    <!-- Card 3: Private Deployment -->
+    <g transform="translate(16, 284)">
+      <rect width="286" height="110" rx="11" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.3"/>
+      <rect x="14" y="14" width="32" height="32" rx="8" fill="#ECFDF5"/>
+      <path d="M30 20 L38 23.5 V29.5 C38 34.5 34.5 38.2 30 39.5 C25.5 38.2 22 34.5 22 29.5 V23.5 Z" fill="none" stroke="#059669" stroke-width="1.8"/>
+      <text x="56" y="28" fill="#0F172A" font-size="13" font-weight="700">企业私有部署 Web 端</text>
+      <text x="56" y="45" fill="#047857" font-size="11" font-weight="500">部署于企业自有内网 · 网页经 SSH 连服务器</text>
+      <text x="14" y="69" fill="#475569" font-size="10.8">• 数据全程不出内网，适配离线与隔离环境</text>
+      <text x="14" y="88" fill="#475569" font-size="10.8">• 目标业务机无需安装传统重型 Web 面板</text>
+    </g>
+  </g>
+
+  <!-- Arrows: Column 1 -> Column 2 -->
+  <line x1="358" y1="220" x2="404" y2="220" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <line x1="358" y1="330" x2="404" y2="330" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <line x1="358" y1="446" x2="404" y2="446" stroke="#059669" stroke-width="2" marker-end="url(#arrow-emerald)"/>
+
+  <!-- ==================== COLUMN 2: SSH TUNNEL FORWARDING BOUNDARY ==================== -->
+  <g transform="translate(412, 108)">
+    <rect width="232" height="412" rx="14" fill="url(#tunnel-grad)" stroke="#93C5FD" stroke-width="1.5" filter="url(#card-shadow)"/>
+
+    <!-- Lock Icon Badge -->
+    <circle cx="116" cy="54" r="24" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+    <rect x="107" y="51" width="18" height="14" rx="3" fill="none" stroke="#2563EB" stroke-width="2"/>
+    <path d="M111 51 V46 A5 5 0 0 1 121 46 V51" fill="none" stroke="#2563EB" stroke-width="2"/>
+
+    <text x="116" y="102" text-anchor="middle" fill="#0F172A" font-size="14" font-weight="700">SSH 内网隧道转发</text>
+    <text x="116" y="121" text-anchor="middle" fill="#3B82F6" font-size="11.2" font-weight="600">复用已有 SSH 端口（端到端加密）</text>
+
+    <!-- Dashed boundary divider -->
+    <line x1="22" y1="140" x2="210" y2="140" stroke="#BFDBFE" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Key Guarantee Pills -->
+    <g transform="translate(18, 156)">
+      <rect width="196" height="52" rx="10" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1"/>
+      <text x="98" y="22" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">零重型面板安装</text>
+      <text x="98" y="40" text-anchor="middle" fill="#64748B" font-size="10.5">不装传统 Web 面板与依赖栈</text>
+    </g>
+
+    <g transform="translate(18, 220)">
+      <rect width="196" height="52" rx="10" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1"/>
+      <text x="98" y="22" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">零额外公网端口</text>
+      <text x="98" y="40" text-anchor="middle" fill="#64748B" font-size="10.5">仅转发至本机回环 · 绝不外露</text>
+    </g>
+
+    <g transform="translate(18, 284)">
+      <rect width="196" height="52" rx="10" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1"/>
+      <text x="98" y="22" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">全链路隧道复用</text>
+      <text x="98" y="40" text-anchor="middle" fill="#64748B" font-size="10.5">高速文件 / 终端 / CLI 同通道</text>
+    </g>
+
+    <!-- Bottom Pill -->
+    <rect x="26" y="356" width="180" height="34" rx="17" fill="#2563EB"/>
+    <text x="116" y="377" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="600">安全信任边界 · 最小暴露面</text>
+  </g>
+
+  <!-- Arrows: Column 2 -> Column 3 -->
+  <line x1="644" y1="226" x2="692" y2="226" stroke="#4F46E5" stroke-width="2.2" marker-end="url(#arrow-indigo)"/>
+  <line x1="644" y1="406" x2="692" y2="406" stroke="#4F46E5" stroke-width="2.2" marker-end="url(#arrow-indigo)"/>
+
+  <!-- ==================== COLUMN 3: MANAGED LINUX SERVER LAYER ==================== -->
+  <g transform="translate(700, 108)">
+    <rect width="460" height="412" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2" filter="url(#card-shadow)"/>
+    <rect x="16" y="14" width="6" height="18" rx="3" fill="#4F46E5"/>
+    <text x="30" y="28" fill="#0F172A" font-size="13.5" font-weight="700">目标 Linux 服务器（轻量代理 GA + 全应用 CLI）</text>
+    <text x="30" y="46" fill="#64748B" font-size="11">任意标准 Linux 发行版 · GA 仅监听本地回环，通过 SSH 隧道安全通信</text>
+
+    <!-- Block A: Lightweight Agent GA -->
+    <g transform="translate(16, 62)">
+      <rect width="428" height="128" rx="11" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+      <text x="16" y="24" fill="#0F172A" font-size="12.5" font-weight="700">轻量本地代理 GA（GM Agent · 零公网监听）</text>
+
+      <!-- 4 Mini Capability Chips -->
+      <rect x="16" y="38" width="192" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="112" y="59" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">隧道高速文件传输 &amp; 在线编辑</text>
+
+      <rect x="220" y="38" width="192" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="316" y="59" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">交互终端 &amp; 实时资源监控</text>
+
+      <rect x="16" y="80" width="192" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="112" y="101" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">内置浏览器 · 穿透内网 Web</text>
+
+      <rect x="220" y="80" width="192" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="316" y="101" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">统一 CLI 调度 &amp; 进程隔离</text>
+    </g>
+
+    <!-- Block B: CLI-First Micro-Apps -->
+    <g transform="translate(16, 204)">
+      <rect width="428" height="192" rx="11" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.3"/>
+      <text x="16" y="24" fill="#0F172A" font-size="12.5" font-weight="700">全应用 CLI-First 微应用层（桌面 UI 与 GMAI 共用底座）</text>
+      <text x="16" y="42" fill="#4F46E5" font-size="10.5" font-weight="500">所有应用均提供标准化 CLI 接口，GMAI 智能体可直接透明调用 · 按需装卸</text>
+
+      <!-- Featured App: GM WAF -->
+      <rect x="16" y="56" width="396" height="58" rx="9" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.2"/>
+      <circle cx="32" cy="76" r="5" fill="#4F46E5"/>
+      <text x="44" y="80" fill="#1E1B4B" font-size="12" font-weight="700">官方精选 CLI 微应用：网站防火墙 WAF（GM WAF）</text>
+      <text x="28" y="101" fill="#4338CA" font-size="10.2">附着宿主机 Nginx · 50+ CLI 指令 · 待机 ~68 MB · 84.50% 检出</text>
+
+      <!-- Other Micro-Apps Row -->
+      <rect x="16" y="128" width="92" height="46" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="62" y="149" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="600">Nginx 站点</text>
+      <text x="62" y="164" text-anchor="middle" fill="#64748B" font-size="9.8">CLI / 桌面双控</text>
+
+      <rect x="117" y="128" width="92" height="46" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="163" y="149" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="600">数据库管理</text>
+      <text x="163" y="164" text-anchor="middle" fill="#64748B" font-size="9.8">MySQL / Redis</text>
+
+      <rect x="218" y="128" width="92" height="46" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="264" y="149" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="600">Docker 容器</text>
+      <text x="264" y="164" text-anchor="middle" fill="#64748B" font-size="9.8">编排与排障</text>
+
+      <rect x="319" y="128" width="93" height="46" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="365" y="149" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="600">生态扩展应用</text>
+      <text x="365" y="164" text-anchor="middle" fill="#64748B" font-size="9.8">开源 SDK 构建</text>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM BAR: GMAI + SDK + TIMELINE ==================== -->
+  <g transform="translate(40, 540)">
+    <!-- Card 1: GMAI -->
+    <rect x="0" y="0" width="362" height="96" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#card-shadow)"/>
+    <circle cx="22" cy="26" r="5" fill="#4F46E5"/>
+    <text x="34" y="30" fill="#0F172A" font-size="13" font-weight="700">GMAI 原生调用全应用 CLI</text>
+    <text x="20" y="54" fill="#475569" font-size="11.2">直接调度各微应用标准 CLI · 建站 / 查日志 / 配 WAF</text>
+    <text x="20" y="75" fill="#64748B" font-size="10.8">人机共用同一套 CLI，每一步 AI 执行透明、可控、可审计</text>
+
+    <!-- Card 2: Open SDK -->
+    <rect x="379" y="0" width="362" height="96" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#card-shadow)"/>
+    <circle cx="401" cy="26" r="5" fill="#059669"/>
+    <text x="413" y="30" fill="#0F172A" font-size="13" font-weight="700">开放微应用生态与开源 SDK</text>
+    <text x="399" y="54" fill="#475569" font-size="11.2">Python / Go 应用骨架 · 前端 gm-app-sdk · gmcli</text>
+    <text x="399" y="75" fill="#64748B" font-size="10.8">MIT / ISC 开源，快速构建兼顾桌面与 AI 调用的运维微应用</text>
+
+    <!-- Card 3: Pioneer Milestones -->
+    <rect x="758" y="0" width="362" height="96" rx="12" fill="#F8FAFC" stroke="#C7D2FE" stroke-width="1.2" filter="url(#card-shadow)"/>
+    <circle cx="780" cy="26" r="5" fill="#2563EB"/>
+    <text x="792" y="30" fill="#0F172A" font-size="13" font-weight="700">架构首创与演进里程碑</text>
+    <text x="778" y="54" fill="#334155" font-size="11.2" font-weight="600">2024 立项首创无面板 SSH 桌面架构 → 2025.06 首次公开亮相</text>
+    <text x="778" y="75" fill="#64748B" font-size="10.8">已演进至全应用 CLI + GMAI 架构 · v2.0.13 · gm.cn</text>
+  </g>
+</svg>
