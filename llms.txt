@@ -18,5 +18,6 @@
 - Architecture Diagrams: docs/images/architecture-en.svg (EN) / docs/images/architecture-zh.svg (ZH)
 - Official WAF Repository: https://github.com/GMSSH/gm-waf
 - Official VM Manager Repository: https://github.com/GMSSH/gm-vm
+- Discord Community: https://discord.gg/dYTHnEVW
 - Security Policy: SECURITY.md
 - License: LICENSE

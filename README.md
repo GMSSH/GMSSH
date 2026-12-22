@@ -2,7 +2,7 @@
 
 # GMSSH — No Panel to Install. Just SSH.
 
-<p align="center"><a href="./LICENSE"><img src="https://img.shields.io/badge/SDK%20License-MIT-10b981.svg" alt="MIT License" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/download"><img src="https://img.shields.io/badge/Platform-Windows%20%C2%B7%20macOS%20%C2%B7%20Web-3b82f6.svg" alt="Windows macOS Web" height="20" align="absmiddle"></a> <a href="#1-what-is-gmssh"><img src="https://img.shields.io/badge/Server%20Panel-Zero%20Install%20(SSH%20Only)-6366f1.svg" alt="No Panel to Install" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-waf"><img src="https://img.shields.io/badge/Featured%20App-GM%20WAF-0ea5e9.svg" alt="Featured App GM WAF" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-vm"><img src="https://img.shields.io/badge/Featured%20App-GM%20VM-14b8a6.svg" alt="Featured App GM VM" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/download"><img src="https://img.shields.io/badge/Latest-v2.0.13-334155.svg" alt="Latest Release v2.0.13" height="20" align="absmiddle"></a></p>
+<p align="center"><a href="./LICENSE"><img src="https://img.shields.io/badge/SDK%20License-MIT-10b981.svg" alt="MIT License" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/download"><img src="https://img.shields.io/badge/Platform-Windows%20%C2%B7%20macOS%20%C2%B7%20Web-3b82f6.svg" alt="Windows macOS Web" height="20" align="absmiddle"></a> <a href="#1-what-is-gmssh"><img src="https://img.shields.io/badge/Server%20Panel-Zero%20Install%20(SSH%20Only)-6366f1.svg" alt="No Panel to Install" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-waf"><img src="https://img.shields.io/badge/Featured%20App-GM%20WAF-0ea5e9.svg" alt="Featured App GM WAF" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-vm"><img src="https://img.shields.io/badge/Featured%20App-GM%20VM-14b8a6.svg" alt="Featured App GM VM" height="20" align="absmiddle"></a> <a href="https://discord.gg/dYTHnEVW"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2.svg?logo=discord&logoColor=white" alt="Join GMSSH Discord" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/download"><img src="https://img.shields.io/badge/Latest-v2.0.13-334155.svg" alt="Latest Release v2.0.13" height="20" align="absmiddle"></a></p>
 
 <p align="center"><strong>English</strong> · <a href="./README.cn.md">简体中文</a></p>
 
@@ -12,7 +12,7 @@
 
 > **Repository Scope**: This repository hosts the open-source **GMSSH developer ecosystem**—App SDKs (Python / Go / Frontend), the `gmcli` scaffold, App Center index, and sample apps. The GMSSH desktop client itself is closed-source; download it from [gmssh.com](https://www.gmssh.com/download).
 >
-> **Official Links**: [Website](https://www.gmssh.com/) · [Download Client](https://www.gmssh.com/download) · [Launch Web App](https://web.gmssh.com/newweb/) · [Documentation](https://docs.gmssh.com/) · [GM WAF](https://github.com/GMSSH/gm-waf) · [GM VM](https://github.com/GMSSH/gm-vm) · [Issues](https://github.com/GMSSH/GMSSH/issues) · [Security](./SECURITY.md)
+> **Official Links**: [Website](https://www.gmssh.com/) · [Download Client](https://www.gmssh.com/download) · [Launch Web App](https://web.gmssh.com/newweb/) · [Documentation](https://docs.gmssh.com/) · [Discord](https://discord.gg/dYTHnEVW) · [GM WAF](https://github.com/GMSSH/gm-waf) · [GM VM](https://github.com/GMSSH/gm-vm) · [Issues](https://github.com/GMSSH/GMSSH/issues) · [Security](./SECURITY.md)
 
 | Key Facts | Details |
 | :--- | :--- |
@@ -183,6 +183,7 @@ Choose Private Deployment when your servers sit inside an isolated intranet or w
 ## 10. Community, Security & Star History
 
 - **Website & Docs**: [www.gmssh.com](https://www.gmssh.com/) · [docs.gmssh.com](https://docs.gmssh.com/)
+- **Discord Community**: [Join GMSSH Discord](https://discord.gg/dYTHnEVW) — get help with SSH, Docker, Nginx & GMAI, share setups, and vote on new features
 - **Issues & Feedback**: [GitHub Issues](https://github.com/GMSSH/GMSSH/issues)
 - **Security Reporting**: See [SECURITY.md](./SECURITY.md) or report privately via [GitHub Security Advisories](https://github.com/GMSSH/GMSSH/security/advisories).
 - **License**: Developer SDKs, skeletons, and examples in this repository are licensed under [MIT](./LICENSE) (subdirectories with their own `LICENSE` files retain their respective terms).
