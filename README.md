@@ -2,7 +2,7 @@
 
 # GMSSH — No Panel to Install. Just SSH.
 
-<p align="center"><a href="./LICENSE"><img src="https://img.shields.io/badge/SDK%20License-MIT-10b981.svg" alt="MIT License" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/download"><img src="https://img.shields.io/badge/Platform-Windows%20%C2%B7%20macOS%20%C2%B7%20Web-3b82f6.svg" alt="Windows macOS Web" height="20" align="absmiddle"></a> <a href="#1-what-is-gmssh"><img src="https://img.shields.io/badge/Server%20Panel-Zero%20Install%20(SSH%20Only)-6366f1.svg" alt="No Panel to Install" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-waf"><img src="https://img.shields.io/badge/Featured%20App-GM%20WAF-0ea5e9.svg" alt="Featured App GM WAF" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/download"><img src="https://img.shields.io/badge/Latest-v2.0.13-334155.svg" alt="Latest Release v2.0.13" height="20" align="absmiddle"></a></p>
+<p align="center"><a href="./LICENSE"><img src="https://img.shields.io/badge/SDK%20License-MIT-10b981.svg" alt="MIT License" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/download"><img src="https://img.shields.io/badge/Platform-Windows%20%C2%B7%20macOS%20%C2%B7%20Web-3b82f6.svg" alt="Windows macOS Web" height="20" align="absmiddle"></a> <a href="#1-what-is-gmssh"><img src="https://img.shields.io/badge/Server%20Panel-Zero%20Install%20(SSH%20Only)-6366f1.svg" alt="No Panel to Install" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-waf"><img src="https://img.shields.io/badge/Featured%20App-GM%20WAF-0ea5e9.svg" alt="Featured App GM WAF" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-vm"><img src="https://img.shields.io/badge/Featured%20App-GM%20VM-14b8a6.svg" alt="Featured App GM VM" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/download"><img src="https://img.shields.io/badge/Latest-v2.0.13-334155.svg" alt="Latest Release v2.0.13" height="20" align="absmiddle"></a></p>
 
 <p align="center"><strong>English</strong> · <a href="./README.cn.md">简体中文</a></p>
 
@@ -12,7 +12,7 @@
 
 > **Repository Scope**: This repository hosts the open-source **GMSSH developer ecosystem**—App SDKs (Python / Go / Frontend), the `gmcli` scaffold, App Center index, and sample apps. The GMSSH desktop client itself is closed-source; download it from [gmssh.com](https://www.gmssh.com/download).
 >
-> **Official Links**: [Website](https://www.gmssh.com/) · [Download Client](https://www.gmssh.com/download) · [Launch Web App](https://web.gmssh.com/newweb/) · [Documentation](https://docs.gmssh.com/) · [GM WAF](https://github.com/GMSSH/gm-waf) · [Issues](https://github.com/GMSSH/GMSSH/issues) · [Security](./SECURITY.md)
+> **Official Links**: [Website](https://www.gmssh.com/) · [Download Client](https://www.gmssh.com/download) · [Launch Web App](https://web.gmssh.com/newweb/) · [Documentation](https://docs.gmssh.com/) · [GM WAF](https://github.com/GMSSH/gm-waf) · [GM VM](https://github.com/GMSSH/gm-vm) · [Issues](https://github.com/GMSSH/GMSSH/issues) · [Security](./SECURITY.md)
 
 | Key Facts | Details |
 | :--- | :--- |
@@ -20,6 +20,7 @@
 | **Platforms & Deployment** | Native **Windows / macOS** client, **Web** edition, and self-hosted **Private Deployment** (web-based intranet access over SSH) |
 | **Built-in Capabilities** | Multi-window desktop, high-speed tunnel file transfer & inline editor, terminal + **GMAI** natively calling **CLI-First** micro-apps, server browser |
 | **Official Security App** | **[GM WAF (`Web Firewall (WAF)`)](https://github.com/GMSSH/gm-waf)** — Host Nginx WAF (`~68 MB` idle RSS, zero Docker, `84.50%` BlazeHTTP detection) |
+| **Official VM App** | **[GM VM (`VM Manager`)](https://github.com/GMSSH/gm-vm)** — Native KVM / libvirt VM manager (`~5.4–5.8 MB` zero-CGO Go, zero Docker, loopback noVNC, anti-lockout networking) |
 | **Developer Ecosystem** | Open-source SDKs (`simplejrpc`, `gmcli`, `gm-app-sdk`, Go/Python skeletons) under MIT / ISC |
 
 <p align="center">
@@ -39,7 +40,7 @@ GMSSH bridges the gap between **raw SSH terminals** (lightweight, zero footprint
 </p>
 
 - **Encrypted SSH Tunnel & Lightweight Local Agent (`GA`)**: High-speed file transfer (without SFTP), interactive terminals, built-in server browser, and app RPCs all travel over an encrypted SSH intranet tunnel to a lightweight loopback-only agent (`GA`, zero public listening port)—similar in spirit to VS Code Remote-SSH, keeping managed servers free of heavy web panels and extra exposed ports.
-- **CLI-First Micro-Apps for Both Humans & GMAI**: Every micro-app (including **GM WAF**'s 50+ CLI actions) exposes a standardized CLI interface, so the desktop UI and **GMAI** share one transparent, auditable execution layer.
+- **CLI-First Micro-Apps for Both Humans & GMAI**: Every micro-app (including **GM WAF**'s 50+ CLI actions and **GM VM**'s 60+ CLI actions) exposes a standardized CLI interface, so the desktop UI and **GMAI** share one transparent, auditable execution layer.
 - **Private Deployment (Self-Hosted Web Access)**: Deploy the GMSSH web entry inside your own intranet or air-gapped network, then open it in your browser to connect into your Linux servers over SSH—keeping all traffic strictly internal while still requiring no panel on managed servers.
 
 ---
@@ -66,6 +67,11 @@ GMSSH bridges the gap between **raw SSH terminals** (lightweight, zero footprint
 > **[github.com/GMSSH/gm-waf](https://github.com/GMSSH/gm-waf)** · 1-Click Install in GMSSH App Center (search **Web Firewall (WAF)**)
 
 GMSSH's flagship security app attaches directly to your existing host Nginx with **zero Docker** and **~68 MB idle RSS**—delivering **84.50% detection** (`12.89–12.92 ms` avg latency on the 33,877-sample BlazeHTTP v0.3.0 corpus), **16,434 QPS** static fast-path, **17 protection categories + 13 CVE virtual patches** (including Next.js `CVE-2025-29927`), 2D/3D attack maps, and TCP `80,443`-scoped host firewall linkage that never locks out SSH.
+
+### Featured Official App — GM VM (`VM Manager`)
+> **[github.com/GMSSH/gm-vm](https://github.com/GMSSH/gm-vm)** · 1-Click Install in GMSSH App Center (search **VM Manager**)
+
+A free KVM / libvirt virtual machine manager that runs directly on your existing Linux server—no OS wipe, **zero Docker**, and **~5.4–5.8 MB zero-CGO pure Go** (`linux/amd64` & `linux/arm64`). Features a 3-step wizard (fast Cloud-Init provisioning, Windows 10/11 ISO with cached `virtio-win.iso` + arch-matched UEFI/TPM, safe QCOW2/IMG/VMDK/VHDX import), loopback-only (`127.0.0.1`) noVNC console, anti-lockout networking (single/range DNAT with SSH port `22` protection, idle-NIC native bridging, management uplink risk gate), standalone 6-tab hardware control, existing `virsh` VM adoption, and 60+ CLI actions.
 
 ---
 
@@ -161,6 +167,7 @@ Choose Private Deployment when your servers sit inside an isolated intranet or w
 | Repository | Description |
 | :--- | :--- |
 | **[GMSSH/gm-waf](https://github.com/GMSSH/gm-waf)** | **GM WAF** — Free Community Edition Web Application Firewall for host Nginx (`~68 MB` idle RSS, zero Docker, `84.50%` BlazeHTTP detection, native **Web Firewall (WAF)** app in GMSSH App Center) |
+| **[GMSSH/gm-vm](https://github.com/GMSSH/gm-vm)** | **GM VM** — Free Community Edition KVM / libvirt virtual machine manager for existing Linux servers (`~5.4–5.8 MB` zero-CGO pure Go, `amd64` & `arm64`, zero Docker, loopback noVNC, anti-lockout networking, native **VM Manager** app in GMSSH App Center) |
 
 ---
 

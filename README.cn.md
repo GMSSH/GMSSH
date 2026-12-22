@@ -2,7 +2,7 @@
 
 # 极目Linux桌面（GMSSH）
 
-<p align="center"><a href="./LICENSE"><img src="https://img.shields.io/badge/SDK%20%E5%8D%8F%E8%AE%AE-MIT-10b981.svg" alt="MIT 协议" height="20" align="absmiddle"></a> <a href="https://www.gm.cn/download"><img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E5%B9%B3%E5%8F%B0-Windows%20%C2%B7%20macOS%20%C2%B7%20Web-3b82f6.svg" alt="Windows macOS Web" height="20" align="absmiddle"></a> <a href="#1-%E4%BB%80%E4%B9%88%E6%98%AF%E6%9E%81%E7%9B%AElinux%E6%A1%8C%E9%9D%A2"><img src="https://img.shields.io/badge/%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%BE%A7-%E6%97%A0%E9%9C%80%E5%AE%89%E8%A3%85%E9%9D%A2%E6%9D%BF-6366f1.svg" alt="无需安装面板" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-waf"><img src="https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E7%B2%BE%E9%80%89-GM%20WAF%20%E7%BD%91%E7%AB%99%E9%98%B2%E7%81%AB%E5%A2%99-0ea5e9.svg" alt="GM WAF 网站防火墙" height="20" align="absmiddle"></a> <a href="https://www.gm.cn/download"><img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.0.13-334155.svg" alt="最新版本 v2.0.13" height="20" align="absmiddle"></a></p>
+<p align="center"><a href="./LICENSE"><img src="https://img.shields.io/badge/SDK%20%E5%8D%8F%E8%AE%AE-MIT-10b981.svg" alt="MIT 协议" height="20" align="absmiddle"></a> <a href="https://www.gm.cn/download"><img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E5%B9%B3%E5%8F%B0-Windows%20%C2%B7%20macOS%20%C2%B7%20Web-3b82f6.svg" alt="Windows macOS Web" height="20" align="absmiddle"></a> <a href="#1-%E4%BB%80%E4%B9%88%E6%98%AF%E6%9E%81%E7%9B%AElinux%E6%A1%8C%E9%9D%A2"><img src="https://img.shields.io/badge/%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%BE%A7-%E6%97%A0%E9%9C%80%E5%AE%89%E8%A3%85%E9%9D%A2%E6%9D%BF-6366f1.svg" alt="无需安装面板" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-waf"><img src="https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E7%B2%BE%E9%80%89-GM%20WAF%20%E7%BD%91%E7%AB%99%E9%98%B2%E7%81%AB%E5%A2%99-0ea5e9.svg" alt="GM WAF 网站防火墙" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-vm"><img src="https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E7%B2%BE%E9%80%89-GM%20VM%20%E8%99%9A%E6%8B%9F%E6%9C%BA%E7%AE%A1%E7%90%86%E5%99%A8-14b8a6.svg" alt="GM VM 虚拟机管理器" height="20" align="absmiddle"></a> <a href="https://www.gm.cn/download"><img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.0.13-334155.svg" alt="最新版本 v2.0.13" height="20" align="absmiddle"></a></p>
 
 <p align="center"><a href="./README.md">English</a> · <strong>简体中文</strong></p>
 
@@ -12,7 +12,7 @@
 
 > **仓库说明**：本仓库是极目Linux桌面（GMSSH）生态的**开源开发者入口**，提供应用 SDK、`gmcli` 脚手架、应用中心索引与示例工程；桌面客户端本体闭源，请前往 [官网](https://www.gm.cn/download) 获取。
 >
-> **官方入口**：[极目官网](https://www.gm.cn/) · [客户端下载](https://www.gm.cn/download) · [Web 版直达](https://web.gm.cn/newweb/#/) · [产品文档](https://docs.gm.cn/zh/guide/) · [社区反馈](https://hub.gm.cn/) · [GM WAF](https://github.com/GMSSH/gm-waf) · [安全反馈](./SECURITY.md)
+> **官方入口**：[极目官网](https://www.gm.cn/) · [客户端下载](https://www.gm.cn/download) · [Web 版直达](https://web.gm.cn/newweb/#/) · [产品文档](https://docs.gm.cn/zh/guide/) · [社区反馈](https://hub.gm.cn/) · [GM WAF](https://github.com/GMSSH/gm-waf) · [GM VM](https://github.com/GMSSH/gm-vm) · [安全反馈](./SECURITY.md)
 
 | 关键事实 | 说明 |
 | :--- | :--- |
@@ -20,6 +20,7 @@
 | **使用与部署方式** | **Windows / macOS** 客户端、官方 **Web** 网页版，以及**支持私有部署**（内网自建网页端经 SSH 隧道连接服务器） |
 | **内置核心能力** | 类桌面多窗口交互、隧道高速文件传输与在线编辑、终端 + **GMAI**（原生调用全应用 **CLI-First** 接口）、内置服务器浏览器、按需微应用 |
 | **官方精选安全应用** | **[GM WAF（网站防火墙 WAF）](https://github.com/GMSSH/gm-waf)** —— 面向宿主机 Nginx 的免费社区版 WAF（待机 ~68 MB、免 Docker、BlazeHTTP 84.50% 检出率） |
+| **官方精选虚拟化应用** | **[GM VM（虚拟机管理器）](https://github.com/GMSSH/gm-vm)** —— 面向现有 Linux 宿主机的免费社区版 KVM / libvirt 虚拟机管理器（纯 Go 零 CGO 约 5.4–5.8 MB、免 Docker、本机回环 noVNC、防失联网络护栏） |
 | **开源开发者生态** | Python / Go / 前端应用 SDK、`gmcli` 脚手架、应用中心索引与完整示例（MIT / ISC） |
 
 <p align="center">
@@ -39,7 +40,7 @@
 </p>
 
 - **SSH 内网隧道转发 + 轻量本地代理 `GA`**：文件高速传输（非 SFTP）、交互终端、内置服务器浏览器与应用控制指令，均通过加密 SSH 内网隧道转发至仅监听本机回环地址的轻量代理 `GA`（类似 VS Code Remote-SSH 模式）——业务机无需安装传统重型 Web 面板，也不开放额外公网管理端口。
-- **全应用 CLI-First，原生赋能 GMAI**：全线微应用（含 **GM WAF** 50+ CLI 指令）统一升级为 CLI-First 架构，桌面图形界面与 **GMAI** 智能运维助手共用同一套命令行底座，操作全程透明、可审计。
+- **全应用 CLI-First，原生赋能 GMAI**：全线微应用（含 **GM WAF** 50+ 与 **GM VM** 60+ CLI 指令）统一升级为 CLI-First 架构，桌面图形界面与 **GMAI** 智能运维助手共用同一套命令行底座，操作全程透明、可审计。
 - **支持私有部署（自建网页端经 SSH 连接服务器）**：支持将极目Linux桌面 Web 端私有化部署在企业自有内网环境中，团队通过内网浏览器经 SSH 隧道连接管理多台 Linux 服务器，数据完全留在内网且同样免装传统面板。
 
 ---
@@ -66,6 +67,11 @@
 > **[github.com/GMSSH/gm-waf](https://github.com/GMSSH/gm-waf)** · 应用中心搜索 **「网站防火墙 WAF」** 一键免登录安装
 
 面向宿主机现有 Nginx 的免费社区版 Web 应用防火墙：**免 Docker**、待机仅 **~68 MB 内存**、静态资源原生 `sendfile()` 直出 **16,434 QPS**（WordPress `?ver=` 直通 **27,865 QPS**），官方 33,877 样本 BlazeHTTP v0.3.0 实测 **84.50% 检出率 / 12.89–12.92 ms 平均耗时**；内置 **17 类防护 + 13 条高危 CVE 虚拟补丁**（含 Next.js `CVE-2025-29927`）、2D/3D 攻击态势地球与仅封 TCP `80,443` 绝不锁死 SSH 的宿主机防火墙联动。
+
+### 官方精选虚拟化应用 —— GM VM（虚拟机管理器）
+> **[github.com/GMSSH/gm-vm](https://github.com/GMSSH/gm-vm)** · 应用中心搜索 **「虚拟机管理器」** 一键安装
+
+面向现有 Linux 服务器的免费社区版 KVM / libvirt 虚拟机管理器：无需清空重装整机系统、**免 Docker**、纯 Go 零 CGO 单二进制（压缩包约 **5.4–5.8 MB**，原生支持 `linux/amd64` 与 `linux/arm64`）。内置 3 步建机向导（Cloud-Init 快速初始化、Windows 10/11 自动挂载本地缓存 `virtio-win.iso` 与按架构匹配 UEFI/TPM、QCOW2/IMG/VMDK/VHDX 安全导入）、严格监听 `127.0.0.1` 的 noVNC 控制台、单口/端口段 DNAT 与防失联桥接护栏、独立 6 页签硬件管控窗口、存量 `virsh` 虚拟机无感接管与 60+ CLI 指令。
 
 ---
 
@@ -164,6 +170,7 @@
 | 仓库 | 说明 |
 | :--- | :--- |
 | **[GMSSH/gm-waf](https://github.com/GMSSH/gm-waf)** | **GM WAF** —— 面向宿主机 Nginx 的免费社区版 Web 应用防火墙（待机 ~68 MB、免 Docker、BlazeHTTP 84.50% 检出率，极目Linux桌面应用中心原生「**网站防火墙 WAF**」应用） |
+| **[GMSSH/gm-vm](https://github.com/GMSSH/gm-vm)** | **GM VM** —— 面向现有 Linux 宿主机的免费社区版 KVM / libvirt 虚拟机管理器（纯 Go 零 CGO 约 5.4–5.8 MB、`amd64` 与 `arm64`、免 Docker、本机回环 noVNC、防失联网络护栏，极目Linux桌面应用中心原生「**虚拟机管理器**」应用） |
 
 ---
 
