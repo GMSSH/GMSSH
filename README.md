@@ -2,7 +2,7 @@
 
 # GMSSH — No Panel to Install. Just SSH.
 
-<p align="center"><a href="./LICENSE"><img src="https://img.shields.io/badge/SDK%20License-MIT-10b981.svg" alt="MIT License" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/download"><img src="https://img.shields.io/badge/Platform-Windows%20%C2%B7%20macOS%20%C2%B7%20Web-3b82f6.svg" alt="Windows macOS Web" height="20" align="absmiddle"></a> <a href="#1-what-is-gmssh"><img src="https://img.shields.io/badge/Server%20Panel-Zero%20Install%20(SSH%20Only)-6366f1.svg" alt="No Panel to Install" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-waf"><img src="https://img.shields.io/badge/Featured%20App-GM%20WAF-0ea5e9.svg" alt="Featured App GM WAF" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-vm"><img src="https://img.shields.io/badge/Featured%20App-GM%20VM-14b8a6.svg" alt="Featured App GM VM" height="20" align="absmiddle"></a> <a href="https://discord.gg/ZwjKdRG8en"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2.svg?logo=discord&logoColor=white" alt="Join GMSSH Discord" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/download"><img src="https://img.shields.io/badge/Latest-v2.0.13-334155.svg" alt="Latest Release v2.0.13" height="20" align="absmiddle"></a></p>
+<p align="center"><a href="./LICENSE"><img src="https://img.shields.io/badge/SDK%20License-MIT-10b981.svg" alt="MIT License" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/download"><img src="https://img.shields.io/badge/Platform-Windows%20%C2%B7%20macOS%20%C2%B7%20Web-3b82f6.svg" alt="Windows macOS Web" height="20" align="absmiddle"></a> <a href="#1-what-is-gmssh"><img src="https://img.shields.io/badge/Server%20Panel-Zero%20Install%20(SSH%20Only)-6366f1.svg" alt="No Panel to Install" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-waf"><img src="https://img.shields.io/badge/Featured%20App-GM%20WAF-0ea5e9.svg" alt="Featured App GM WAF" height="20" align="absmiddle"></a> <a href="https://github.com/GMSSH/gm-vm"><img src="https://img.shields.io/badge/Featured%20App-GM%20VM-14b8a6.svg" alt="Featured App GM VM" height="20" align="absmiddle"></a> <a href="https://discord.gg/ZwjKdRG8en"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2.svg?logo=discord&logoColor=white" alt="Join GMSSH Discord" height="20" align="absmiddle"></a> <a href="https://www.gmssh.com/changelog/"><img src="https://img.shields.io/badge/Latest-v2.0.14-334155.svg" alt="Latest Release v2.0.14" height="20" align="absmiddle"></a></p>
 
 <p align="center"><strong>English</strong> · <a href="./README.cn.md">简体中文</a></p>
 
@@ -12,7 +12,7 @@
 
 > **Repository Scope**: This repository hosts the open-source **GMSSH developer ecosystem**—App SDKs (Python / Go / Frontend), the `gmcli` scaffold, App Center index, and sample apps. The GMSSH desktop client itself is closed-source; download it from [gmssh.com](https://www.gmssh.com/download).
 >
-> **Official Links**: [Website](https://www.gmssh.com/) · [Download Client](https://www.gmssh.com/download) · [Launch Web App](https://web.gmssh.com/newweb/) · [Documentation](https://docs.gmssh.com/) · [Discord](https://discord.gg/ZwjKdRG8en) · [GM WAF](https://github.com/GMSSH/gm-waf) · [GM VM](https://github.com/GMSSH/gm-vm) · [Issues](https://github.com/GMSSH/GMSSH/issues) · [Security](./SECURITY.md)
+> **Official Links**: [Website](https://www.gmssh.com/) · [Download Client](https://www.gmssh.com/download) · [Launch Web App](https://web.gmssh.com/newweb/) · [Documentation](https://docs.gmssh.com/) · [Discord](https://discord.gg/ZwjKdRG8en) · [X](https://x.com/GMSSH_OpsTool) · [Product Hunt](https://www.producthunt.com/products/gmssh) · [GM WAF](https://github.com/GMSSH/gm-waf) · [GM VM](https://github.com/GMSSH/gm-vm) · [Issues](https://github.com/GMSSH/GMSSH/issues) · [Security](./SECURITY.md)
 
 | Key Facts | Details |
 | :--- | :--- |
@@ -51,7 +51,7 @@ GMSSH bridges the gap between **raw SSH terminals** (lightweight, zero footprint
 | :--- | :--- | :--- | :--- |
 | **PC Client (Recommended)** | Native Windows / macOS app connecting over SSH | Daily driver: multi-window, right-click menus, native shortcuts | **[Download GMSSH](https://www.gmssh.com/download)** |
 | **Web Edition** | Official browser client connecting over SSH | Instant trial, temporary devices, zero local install | **[Open web.gmssh.com](https://web.gmssh.com/newweb/)** |
-| **Private Deployment** | Self-hosted web gateway in your intranet connecting to servers over SSH | Intranet / air-gapped networks, team self-hosting & compliance | **[Learn More](https://www.gmssh.com/private)** |
+| **Private Deployment** | Self-hosted web gateway in your intranet connecting to servers over SSH | Intranet / air-gapped networks, team self-hosting & compliance | **[Learn More](https://www.gmssh.com/enterprise/)** |
 
 ---
 
@@ -145,7 +145,7 @@ Windows, macOS, and modern Web browsers for the client; any standard Linux distr
 All developer SDKs (`sdk/app-sdk-py`, `sdk/gmscaffold`, `gmssh-front-sdk`, Go/Python app skeletons), the App Center index (`apps/`), and sample apps (`examples/`) are open source here. The GMSSH desktop client binary is closed-source and available at [gmssh.com/download](https://www.gmssh.com/download).
 
 **When should I choose Private Deployment?**  
-Choose Private Deployment when your servers sit inside an isolated intranet or when your team prefers a self-hosted web entry to connect into Linux servers over SSH without relying on external web services. Learn more at [gmssh.com/private](https://www.gmssh.com/private).
+Choose Private Deployment when your servers sit inside an isolated intranet or when your team prefers a self-hosted web entry to connect into Linux servers over SSH without relying on external web services. Learn more at [gmssh.com/enterprise](https://www.gmssh.com/enterprise/).
 
 ---
 
