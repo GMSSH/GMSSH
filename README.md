@@ -24,7 +24,7 @@
 | **Developer Center** | **Coming Soon** — third-party plugin submission and publishing are not open yet (early MIT / ISC SDK & skeleton previews live in this repo) |
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/75ed8016-e8f7-49fe-827e-9c6bf2165917" alt="GMSSH Desktop Overview" />
+  <img src="./docs/images/readme-en/01-desktop-overview.webp" alt="GMSSH Desktop Overview" />
 </p>
 
 ---
@@ -92,38 +92,38 @@ A free KVM / libvirt virtual machine manager that runs directly on your existing
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/77032159-103f-43ea-a5ed-67b74a4e31c7" alt="GMSSH Client" />
-      <br /><sub><b>Multi-Server Client</b> — Fast host management over SSH</sub>
+      <img src="./docs/images/readme-en/02-multi-host-client.webp" alt="GMSSH Multi-Server Client" />
+      <br /><sub><b>Multi-Server Client</b> — Direct SSH connection &amp; host grouping</sub>
     </td>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/c2d7af27-5439-41dc-9626-246644581751" alt="GMSSH Desktop" />
-      <br /><sub><b>Desktop Workspace</b> — Multi-window, icons & right-click menus</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/133623af-d9e3-479d-a4e4-1248a724f277" alt="File Management" />
-      <br /><sub><b>Visual File Manager</b> — High-speed tunnel transfer & inline editing</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/b44e125d-2f9e-4b98-8c12-aa38604ac8fe" alt="Application Center" />
-      <br /><sub><b>App Center</b> — On-demand micro-apps including Web Firewall (WAF)</sub>
+      <img src="./docs/images/readme-en/03-task-manager.webp" alt="GMSSH Live System Telemetry" />
+      <br /><sub><b>Live Telemetry</b> — Real-time CPU, GPU, memory, disk &amp; network load</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/4f593feb-30a9-4a93-8f6b-8040ad548e03" alt="Terminal and AI" />
-      <br /><sub><b>Terminal + AI</b> — Side-by-side shell & command explanation</sub>
+      <img src="./docs/images/readme-en/04-file-manager.webp" alt="GMSSH Visual File Manager" />
+      <br /><sub><b>Visual File Manager</b> — High-speed tunnel transfer &amp; remote download</sub>
     </td>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/087cbfff-c461-49f9-90ab-b91f987fe349" alt="GMAI Agent" />
-      <br /><sub><b>GMAI Assistant</b> — Transparent diagnostics & guided fixes</sub>
+      <img src="./docs/images/readme-en/05-gm-waf.png" alt="GM WAF 3D Threat Globe" />
+      <br /><sub><b>GM WAF</b> — Zero-Docker host Nginx firewall with 3D threat map &amp; live blocks</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./docs/images/readme-en/06-code-editor.png" alt="GM Code Inline Editor" />
+      <br /><sub><b>Inline Code Editor (GM Code)</b> — Edit server configs directly over SSH</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./docs/images/readme-en/07-gmai-assistant.webp" alt="GMAI 2.0 Assistant" />
+      <br /><sub><b>GMAI 2.0 Assistant</b> — Transparent diagnostics, log analysis &amp; /Skills</sub>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="https://github.com/user-attachments/assets/87c82f8a-a0b4-45eb-a53d-40e2d327ac67" alt="Server Browser" width="70%" />
-      <br /><sub><b>Built-in Server Browser</b> — Access internal web services directly through SSH</sub>
+      <img src="./docs/images/readme-en/08-server-browser.png" alt="GMSSH Built-in Server Browser" width="75%" />
+      <br /><sub><b>Built-in Server Browser</b> — Access internal web services directly over SSH</sub>
     </td>
   </tr>
 </table>

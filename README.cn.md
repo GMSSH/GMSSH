@@ -122,7 +122,7 @@
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="https://github.com/user-attachments/assets/87c82f8a-a0b4-45eb-a53d-40e2d327ac67" alt="内置服务器浏览器" width="70%" />
+      <img src="./docs/images/readme-en/08-server-browser.png" alt="GMSSH 内置服务器浏览器" width="75%" />
       <br /><sub><b>内置浏览器</b> — 经 SSH 隧道直接访问服务器内部 Web 服务</sub>
     </td>
   </tr>
