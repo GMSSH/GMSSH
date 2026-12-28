@@ -10,9 +10,9 @@
 
 **GMSSH** is a visual Linux server management workbench—pioneering the **panel-free desktop-over-SSH** architecture (R&D started in **2024**, first public launch in **June 2025**). It delivers a **Windows / macOS-style desktop UI directly over standard SSH**—**no heavy web panel to install on target servers** and **no extra public management ports to open**. High-speed file transfer, terminals, built-in browser, and **CLI-First** micro-apps (natively callable by **GMAI**) all run over encrypted SSH intranet tunnel forwarding to a lightweight loopback-only local agent (`GA`), accessible from PC client, Web edition, or a self-hosted Private Deployment inside your own network.
 
-> **Repository Scope**: This repository hosts the open-source **GMSSH developer ecosystem**—App SDKs (Python / Go / Frontend), the `gmcli` scaffold, App Center index, and sample apps. The GMSSH desktop client itself is closed-source; download it from [gmssh.com](https://www.gmssh.com/download).
+> **Repository Scope**: This repository is the official GitHub hub for **GMSSH** (releases, issue tracking, community discussions, and early open-source SDK/skeleton previews). The **GMSSH Developer Center** and third-party app publishing portal are **Coming Soon**. The GMSSH desktop client itself is closed-source; download it from [gmssh.com](https://www.gmssh.com/download/).
 >
-> **Official Links**: [Website](https://www.gmssh.com/) · [Download Client](https://www.gmssh.com/download) · [Launch Web App](https://web.gmssh.com/newweb/) · [Documentation](https://docs.gmssh.com/) · [Discord](https://discord.gg/ZwjKdRG8en) · [Telegram](https://t.me/gmssh_official) · [X](https://x.com/GMSSH_OpsTool) · [Product Hunt](https://www.producthunt.com/products/gmssh) · [GM WAF](https://github.com/GMSSH/gm-waf) · [GM VM](https://github.com/GMSSH/gm-vm) · [Discussions](https://github.com/GMSSH/GMSSH/discussions) · [Issues](https://github.com/GMSSH/GMSSH/issues) · [Security](./SECURITY.md)
+> **Official Links**: [Website](https://www.gmssh.com/) · [Download Client](https://www.gmssh.com/download/) · [Launch Web App](https://web.gmssh.com/newweb/) · [Documentation](https://docs.gmssh.com/en/guide/) · [Community Forum](https://hub.gmssh.com/) · [Discord](https://discord.gg/ZwjKdRG8en) · [Telegram](https://t.me/gmssh_official) · [X](https://x.com/GMSSH_OpsTool) · [Product Hunt](https://www.producthunt.com/products/gmssh) · [GM WAF](https://github.com/GMSSH/gm-waf) · [GM VM](https://github.com/GMSSH/gm-vm) · [Discussions](https://github.com/GMSSH/GMSSH/discussions) · [Issues](https://github.com/GMSSH/GMSSH/issues) · [Security](./SECURITY.md)
 
 | Key Facts | Details |
 | :--- | :--- |
@@ -21,7 +21,7 @@
 | **Built-in Capabilities** | Multi-window desktop, high-speed tunnel file transfer & inline editor, terminal + **GMAI** natively calling **CLI-First** micro-apps, server browser |
 | **Official Security App** | **[GM WAF (`Web Firewall (WAF)`)](https://github.com/GMSSH/gm-waf)** — Host Nginx WAF (`~71 MB` idle / `160 MB` peak RSS, zero Docker, `86.93%` BlazeHTTP detection, `9.37 ms` avg) |
 | **Official VM App** | **[GM VM (`VM Manager`)](https://github.com/GMSSH/gm-vm)** — Native KVM / libvirt VM manager (`~5.4–5.8 MB` zero-CGO Go, zero Docker, loopback noVNC, anti-lockout networking) |
-| **Developer Ecosystem** | Open-source SDKs (`simplejrpc`, `gmcli`, `gm-app-sdk`, Go/Python skeletons) under MIT / ISC |
+| **Developer Center** | **Coming Soon** — third-party plugin submission and publishing are not open yet (early MIT / ISC SDK & skeleton previews live in this repo) |
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/75ed8016-e8f7-49fe-827e-9c6bf2165917" alt="GMSSH Desktop Overview" />
@@ -142,22 +142,24 @@ Traffic runs over standard encrypted SSH directly between your client/gateway an
 Windows, macOS, and modern Web browsers for the client; any standard Linux distribution with SSH on the server side.
 
 **What is open source in this repository?**  
-All developer SDKs (`sdk/app-sdk-py`, `sdk/gmscaffold`, `gmssh-front-sdk`, Go/Python app skeletons), the App Center index (`apps/`), and sample apps (`examples/`) are open source here. The GMSSH desktop client binary is closed-source and available at [gmssh.com/download](https://www.gmssh.com/download).
+Early SDK and skeleton previews (`sdk/app-sdk-py`, `sdk/gmscaffold`, `gmssh-front-sdk`, Go/Python app skeletons), sample apps (`examples/`), and our standalone featured apps ([GM WAF](https://github.com/GMSSH/gm-waf) and [GM VM](https://github.com/GMSSH/gm-vm)) are open source. The **GMSSH Developer Center** for third-party plugin submission and publishing is **Coming Soon**. The GMSSH desktop client binary is closed-source and available at [gmssh.com/download](https://www.gmssh.com/download/).
 
 **When should I choose Private Deployment?**  
 Choose Private Deployment when your servers sit inside an isolated intranet or when your team prefers a self-hosted web entry to connect into Linux servers over SSH without relying on external web services. Learn more at [gmssh.com/enterprise](https://www.gmssh.com/enterprise/).
 
 ---
 
-## 7. Repository Structure & Developer SDKs
+## 7. Repository Structure & Developer Center (Coming Soon)
+
+> **Developer Center: Coming Soon.** Third-party app onboarding, review, and App Center publishing are not open yet. The directories below are kept here as early open-source previews while the new Developer Center is prepared.
 
 | Directory | Contents |
 | :--- | :--- |
-| [`sdk/`](./sdk/) | Developer SDKs — [app-sdk-py](./sdk/app-sdk-py/) (`simplejrpc`, Python backend), [gmscaffold](./sdk/gmscaffold/) (`gmcli` CLI) |
-| [`gmssh-front-sdk/`](./gmssh-front-sdk/) | Frontend SDK (`npm: gm-app-sdk`, ISC) |
+| [`sdk/`](./sdk/) | Early SDK previews: [app-sdk-py](./sdk/app-sdk-py/) (`simplejrpc`, Python backend) and [gmscaffold](./sdk/gmscaffold/) (`gmcli` CLI) |
+| [`gmssh-front-sdk/`](./gmssh-front-sdk/) | Early frontend SDK preview (`npm: gm-app-sdk`, ISC) |
 | [`gmssh-app-skeleton-go/`](./gmssh-app-skeleton-go/) | Go JSON-RPC micro-app skeleton (`simplejrpc-go`, MIT) |
 | [`gmssh-app-skeleton-back-py/`](./gmssh-app-skeleton-back-py/) | Python backend micro-app skeleton & dev guidelines |
-| [`apps/`](./apps/) | App Center directory (`README.en.md` / `README.md`) & AI coding agent skills |
+| [`apps/`](./apps/) | App Center notes (`README.en.md` / `README.md`) & AI coding agent skills |
 | [`examples/`](./examples/) | Starter micro-app examples (`app-sample-py`, `app-sample-web-html`, `app-sample-web-vue`) |
 
 ---
@@ -175,14 +177,14 @@ Choose Private Deployment when your servers sit inside an isolated intranet or w
 
 - **Deeper Host Organization**: Multi-server tags, environment grouping, and unified global search.
 - **Expanded AI & Automation**: Stronger GMAI troubleshooting, broader CLI coverage across micro-apps, and external MCP support for coding/ops agents.
-- **Richer App Ecosystem**: More 1-click security, container, database, and observability micro-apps plus streamlined SDK tooling.
+- **Developer Center (Coming Soon)**: Open third-party plugin submission, review, and App Center publishing alongside streamlined SDK tooling.
 - **Team Collaboration**: Server sharing, granular RBAC permissions, and tamper-evident operational auditing.
 
 ---
 
 ## 10. Community, Security & Star History
 
-- **Website & Docs**: [www.gmssh.com](https://www.gmssh.com/) · [docs.gmssh.com](https://docs.gmssh.com/)
+- **Website & Docs**: [www.gmssh.com](https://www.gmssh.com/) · [docs.gmssh.com](https://docs.gmssh.com/en/guide/) · [Community Forum](https://hub.gmssh.com/)
 - **Discord Community**: [Join GMSSH Discord](https://discord.gg/ZwjKdRG8en) — get help with SSH, Docker, Nginx & GMAI, share setups, and vote on new features
 - **Issues & Feedback**: [GitHub Issues](https://github.com/GMSSH/GMSSH/issues)
 - **Security Reporting**: See [SECURITY.md](./SECURITY.md) or report privately via [GitHub Security Advisories](https://github.com/GMSSH/GMSSH/security/advisories).

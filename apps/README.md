@@ -1,61 +1,26 @@
-# 🚀GMSSH Apps Center
-<p align="center"><a href="./README.en.md">English</a> | <strong>简体中文</strong></p>ef="#license-terms">开源声明 (License)</a> | <a href="https://www.gm.cn/developer-center">开发者中心 (Dev Center)</a> </p>
+# GMSSH 应用中心
 
-[**官方原生应用**] · [**个人公益扩展**] · [**运维增强工具**]
+<p align="center"><a href="./README.en.md">English</a> | <strong>简体中文</strong></p>
 
-欢迎来到 **GMSSH 应用插件官方中心**。这里汇集了由官方与社区贡献的高效、实用的应用插件与扩展，旨在提升您的服务器运维效率。
-
----
-
-## 📢 商业使用声明
-
-**本项目严禁用于任何形式的商业用途。**
-所有插件仅供个人学习、研究及公益运维使用。未经原作者书面许可，不得将其打包、二次开发后用于盈利性项目或商业交付。
+> **开发者中心：敬请期待。**  
+> 第三方应用插件的接入、审核与应用中心上架暂未对外开放。最新进展请关注 [GMSSH 官方社区](https://hub.gmssh.com/) 或 [Discord](https://discord.gg/ZwjKdRG8en)。
 
 ---
 
-## 🛠️ 已开源应用分类
+## 官方开源精选应用
 
-### 1. 核心环境与容器
+以下官方应用可在 GMSSH 客户端内置的**应用中心**一键安装，也可直接在 GitHub 查阅源码：
 
-| 应用名称 | 功能描述 | 快速跳转 |
-| --- | --- | --- |
-| **Docker Manager** | 一键安装 Docker 环境，支持容器图形化管理与日志监控。 | [立即查看](https://www.google.com/search?q=%23docker-manager) |
-| **LNMP Stack** | 极速部署 Linux + Nginx + MySQL + PHP 高性能环境。 | [立即查看](https://www.google.com/search?q=%23lnmp-stack) |
+| 应用名称 | 开源仓库 | 简介 |
+| :--- | :--- | :--- |
+| **GM WAF（网站防火墙）** | [GMSSH/gm-waf](https://github.com/GMSSH/gm-waf) | 面向宿主机 Nginx 的免费社区版 Web 应用防火墙（待机约 71 MB、免 Docker、OWASP CRS v4 + Go 语义引擎）。 |
+| **GM VM（虚拟机管理器）** | [GMSSH/gm-vm](https://github.com/GMSSH/gm-vm) | 面向现有 Linux 宿主机的免费社区版 KVM / libvirt 虚拟机管理器（约 5.4–5.8 MB 纯 Go 零 CGO、本机回环 noVNC、Cloud-Init、防失联网络护栏）。 |
 
-### 2. 插件与增强工具
+## 本目录内容
 
-| 应用名称 | 功能描述 | 快速跳转 |
-| --- | --- | --- |
-| **System Monitor** | 实时系统资源占用监控（CPU、内存、带宽）。 | [立即查看](https://www.google.com/search?q=%23system-monitor) |
-| **Auto Backup** | 自动化备份插件，支持上传至云端或远程 FTP。 | [立即查看](https://www.google.com/search?q=%23auto-backup) |
-| **Terminal Plus** | 增强型网页终端，支持多窗口协作与快捷命令。 | [立即查看](https://www.google.com/search?q=%23terminal-plus) |
+- [`Ai-Code-Agent/`](./Ai-Code-Agent/) — AI 编码代理技能参考
+- [`LICENSE`](./LICENSE) — 目录许可协议
 
----
+## 应用许愿与反馈
 
-## 📦 应用详情介绍
-
-### <a name="docker-manager"></a>🐳 Docker Manager
-
-* **功能：** 极简安装，支持 Docker Compose 编排。
-* **适用场景：** 快速部署微服务镜像。
-* [查看安装文档](https://www.google.com/search?q=./apps/docker-manager/README.md)
-
----
-
-## 🤝 参与贡献
-
-如果你有好的创意或开发了新的公益插件，欢迎提交 **Pull Request**：
-
-1. Fork 本仓库。
-2. 新建你的应用文件夹并编写 `index.json` 及说明文档。
-3. 提交 PR 并等待审核。
-
----
-
-## 📄 免责声明
-
-1. 本仓库提供的插件均为开源公益性质，作者不对因使用本插件导致的任何数据丢失或服务器异常负责。
-2. 使用前请务必在测试环境先行调试。
-
----
+希望应用中心优先支持哪些服务器工具？欢迎前往 [GMSSH 官方社区与路线图](https://hub.gmssh.com/roadmap) 留言投票，或加入 [Discord 社区](https://discord.gg/ZwjKdRG8en) 交流。

@@ -1,23 +1,28 @@
-# GMSSH (极目Linux桌面)
+# GMSSH
 
-> GMSSH is a visual Linux server management workbench that provides a Windows / macOS-style desktop interface directly over standard SSH—no panel to install on target servers and no extra public admin port to open. Available for Windows, macOS, Web, and self-hosted Private Deployment (web-based intranet access over SSH).
+> GMSSH is a visual Linux server management workbench that provides a desktop-style workspace directly over standard SSH, with no web panel to install on target servers and no extra public admin port to open. Available for Windows, macOS, Web, and self-hosted Enterprise Private Deployment.
 
 ## Key Facts
-- Global Brand & Website: GMSSH (https://www.gmssh.com | Web: https://web.gmssh.com/newweb/ | Docs: https://docs.gmssh.com/)
-- China Brand & Website: 极目Linux桌面 (https://www.gm.cn | Web: https://web.gm.cn/newweb/#/ | Docs: https://docs.gm.cn/zh/guide/)
-- Latest Release: v2.0.13 (Panel-free SSH desktop architecture pioneered in 2024, first launched publicly in June 2025)
-- Architecture: No heavy web panel on managed servers — desktop UI in PC client, official Web app, or self-hosted Private Deployment web gateway forwards traffic over an encrypted SSH intranet tunnel to a lightweight loopback-only local agent (`GA`, zero extra public port). High-speed file transfer runs over the SSH tunnel (not SFTP), and all micro-apps expose standardized CLI-First interfaces natively callable by GMAI.
-- Developer Ecosystem (this repo, MIT / ISC): Python backend SDK (`simplejrpc`), `gmcli` scaffold, frontend SDK (`gm-app-sdk`), Go/Python app skeletons, App Center index, and sample micro-apps
-- Featured Official Security App: GM WAF (`Web Firewall (WAF)` / `网站防火墙 WAF`, v0.4.0) — https://github.com/GMSSH/gm-waf (Free Community Edition host Nginx WAF, ~71 MB idle / 160 MB peak RSS, zero Docker, 86.93% BlazeHTTP v0.3.0 detection, 9.37 ms avg, 17 categories + 13 CVE virtual patches + LLM gateway 1-click anti-FP)
-- Featured Official VM App: GM VM (`VM Manager` / `虚拟机管理器`) — https://github.com/GMSSH/gm-vm (Free Community Edition KVM / libvirt VM manager for existing Linux servers, ~5.4–5.8 MB zero-CGO pure Go, `linux/amd64` & `linux/arm64`, zero Docker, loopback-only noVNC, anti-lockout networking, 60+ CLI actions)
+- Operating Entity: ECCOM PTE. LTD. (Singapore, UEN: 202306748W)
+- Website & Portal: https://www.gmssh.com/ | Web: https://web.gmssh.com/newweb/ | Docs: https://docs.gmssh.com/en/guide/ | Community Forum: https://hub.gmssh.com/
+- Latest Release: v2.0.14 (panel-free SSH desktop architecture pioneered in 2024, first launched publicly in June 2025)
+- Architecture: No heavy web panel on managed servers. Desktop UI in the PC client, official Web app, or self-hosted Enterprise gateway forwards traffic over an encrypted SSH intranet tunnel to a lightweight loopback-only local agent (`GA`, ~5 MB, zero extra public ports). High-speed file transfer runs over the SSH tunnel, and micro-apps expose CLI-First interfaces natively callable by GMAI.
+- Developer Center: Coming Soon. Third-party app submission and publishing are not open yet; early MIT / ISC SDK and skeleton previews (`simplejrpc`, `gmcli`, `gm-app-sdk`, Go/Python skeletons, and sample micro-apps) are hosted in this repository.
+- Featured Official Security App: GM WAF (`Web Firewall (WAF)`, v0.4.0) — https://github.com/GMSSH/gm-waf (Free Community Edition host Nginx WAF, ~71 MB idle / 160 MB peak RSS, zero Docker, 86.93% BlazeHTTP v0.3.0 detection, 9.37 ms avg, 17 categories + 13 CVE virtual patches + LLM gateway 1-click anti-FP)
+- Featured Official VM App: GM VM (`VM Manager`) — https://github.com/GMSSH/gm-vm (Free Community Edition KVM / libvirt VM manager for existing Linux servers, ~5.4–5.8 MB zero-CGO pure Go, `linux/amd64` & `linux/arm64`, zero Docker, loopback-only noVNC, anti-lockout networking, 60+ CLI actions)
 
 ## Links
 - English README: README.md
 - Chinese README: README.cn.md
-- App Center Index: apps/README.en.md / apps/README.md
+- Changelog: https://www.gmssh.com/changelog/
+- Enterprise / Private Deployment: https://www.gmssh.com/enterprise/
+- App Center Notes: apps/README.en.md / apps/README.md
 - Architecture Diagrams: docs/images/architecture-en.svg (EN) / docs/images/architecture-zh.svg (ZH)
 - Official WAF Repository: https://github.com/GMSSH/gm-waf
 - Official VM Manager Repository: https://github.com/GMSSH/gm-vm
+- Community Forum: https://hub.gmssh.com/
 - Discord Community: https://discord.gg/ZwjKdRG8en
+- Telegram Channel: https://t.me/gmssh_official
+- X (Twitter): https://x.com/GMSSH_OpsTool
 - Security Policy: SECURITY.md
 - License: LICENSE

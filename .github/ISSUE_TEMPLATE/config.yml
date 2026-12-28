@@ -6,6 +6,9 @@ contact_links:
   - name: GM WAF Issues / 网站防火墙 WAF 反馈
     url: https://github.com/GMSSH/gm-waf/issues
     about: Issues, false positives, or feature requests for GM WAF (Web Firewall). / 网站防火墙 WAF 的问题与误报反馈。
-  - name: Community Hub / 功能建议社区
-    url: https://hub.gm.cn/
-    about: Vote on product roadmap ideas and community discussions. / 参与产品路线图投票与社区交流。
+  - name: Community Forum & Roadmap / 官方社区与路线图
+    url: https://hub.gmssh.com/
+    about: Vote on product roadmap ideas, troubleshoot, and join community discussions. / 参与产品路线图投票、排障与社区交流。
+  - name: Discord Community / Discord 实时交流
+    url: https://discord.gg/ZwjKdRG8en
+    about: Real-time chat and support with the GMSSH community. / 实时交流与技术支持。
