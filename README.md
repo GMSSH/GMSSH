@@ -12,7 +12,7 @@
 
 > **Repository Scope**: This repository hosts the open-source **GMSSH developer ecosystem**—App SDKs (Python / Go / Frontend), the `gmcli` scaffold, App Center index, and sample apps. The GMSSH desktop client itself is closed-source; download it from [gmssh.com](https://www.gmssh.com/download).
 >
-> **Official Links**: [Website](https://www.gmssh.com/) · [Download Client](https://www.gmssh.com/download) · [Launch Web App](https://web.gmssh.com/newweb/) · [Documentation](https://docs.gmssh.com/) · [Discord](https://discord.gg/ZwjKdRG8en) · [X](https://x.com/GMSSH_OpsTool) · [Product Hunt](https://www.producthunt.com/products/gmssh) · [GM WAF](https://github.com/GMSSH/gm-waf) · [GM VM](https://github.com/GMSSH/gm-vm) · [Discussions](https://github.com/GMSSH/GMSSH/discussions) · [Issues](https://github.com/GMSSH/GMSSH/issues) · [Security](./SECURITY.md)
+> **Official Links**: [Website](https://www.gmssh.com/) · [Download Client](https://www.gmssh.com/download) · [Launch Web App](https://web.gmssh.com/newweb/) · [Documentation](https://docs.gmssh.com/) · [Discord](https://discord.gg/ZwjKdRG8en) · [Telegram](https://t.me/gmssh_official) · [X](https://x.com/GMSSH_OpsTool) · [Product Hunt](https://www.producthunt.com/products/gmssh) · [GM WAF](https://github.com/GMSSH/gm-waf) · [GM VM](https://github.com/GMSSH/gm-vm) · [Discussions](https://github.com/GMSSH/GMSSH/discussions) · [Issues](https://github.com/GMSSH/GMSSH/issues) · [Security](./SECURITY.md)
 
 | Key Facts | Details |
 | :--- | :--- |
