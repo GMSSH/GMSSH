@@ -19,7 +19,7 @@
 | **Core Architecture** | **Panel-free SSH tunnel** (pioneered in 2024, launched Jun 2025): encrypted SSH intranet tunnel forwards to a lightweight loopback-only local agent (**GA**) — zero heavy panel, zero extra public port |
 | **Platforms & Deployment** | Native **Windows / macOS** client, **Web** edition, and self-hosted **Private Deployment** (web-based intranet access over SSH) |
 | **Built-in Capabilities** | Multi-window desktop, high-speed tunnel file transfer & inline editor, terminal + **GMAI** natively calling **CLI-First** micro-apps, server browser |
-| **Official Security App** | **[GM WAF (`Web Firewall (WAF)`)](https://github.com/GMSSH/gm-waf)** — Host Nginx WAF (`~68 MB` idle RSS, zero Docker, `84.50%` BlazeHTTP detection) |
+| **Official Security App** | **[GM WAF (`Web Firewall (WAF)`)](https://github.com/GMSSH/gm-waf)** — Host Nginx WAF (`~71 MB` idle / `160 MB` peak RSS, zero Docker, `86.93%` BlazeHTTP detection, `9.37 ms` avg) |
 | **Official VM App** | **[GM VM (`VM Manager`)](https://github.com/GMSSH/gm-vm)** — Native KVM / libvirt VM manager (`~5.4–5.8 MB` zero-CGO Go, zero Docker, loopback noVNC, anti-lockout networking) |
 | **Developer Ecosystem** | Open-source SDKs (`simplejrpc`, `gmcli`, `gm-app-sdk`, Go/Python skeletons) under MIT / ISC |
 
@@ -66,7 +66,7 @@ GMSSH bridges the gap between **raw SSH terminals** (lightweight, zero footprint
 ### Featured Official App — GM WAF (`Web Firewall (WAF)`)
 > **[github.com/GMSSH/gm-waf](https://github.com/GMSSH/gm-waf)** · 1-Click Install in GMSSH App Center (search **Web Firewall (WAF)**)
 
-GMSSH's flagship security app attaches directly to your existing host Nginx with **zero Docker** and **~68 MB idle RSS**—delivering **84.50% detection** (`12.89–12.92 ms` avg latency on the 33,877-sample BlazeHTTP v0.3.0 corpus), **16,434 QPS** static fast-path, **17 protection categories + 13 CVE virtual patches** (including Next.js `CVE-2025-29927`), 2D/3D attack maps, and TCP `80,443`-scoped host firewall linkage that never locks out SSH.
+GMSSH's flagship security app (`v0.4.0`) attaches directly to your existing host Nginx with **zero Docker** and **~71 MB idle / 160 MB full-load peak RSS**—delivering **86.93% detection** (`9.37–9.38 ms` avg latency, `99.07%` accuracy on the 33,877-sample BlazeHTTP v0.3.0 corpus), **66,551 QPS** static fast-path (**4,703 QPS** dynamic full CRS+semantic), **17 protection categories + 13 CVE virtual patches** (including Next.js `CVE-2025-29927`), LLM inference gateway 1-click anti-FP, 2D/3D attack maps, and TCP `80,443`-scoped host firewall linkage that never locks out SSH.
 
 ### Featured Official App — GM VM (`VM Manager`)
 > **[github.com/GMSSH/gm-vm](https://github.com/GMSSH/gm-vm)** · 1-Click Install in GMSSH App Center (search **VM Manager**)
@@ -166,7 +166,7 @@ Choose Private Deployment when your servers sit inside an isolated intranet or w
 
 | Repository | Description |
 | :--- | :--- |
-| **[GMSSH/gm-waf](https://github.com/GMSSH/gm-waf)** | **GM WAF** — Free Community Edition Web Application Firewall for host Nginx (`~68 MB` idle RSS, zero Docker, `84.50%` BlazeHTTP detection, native **Web Firewall (WAF)** app in GMSSH App Center) |
+| **[GMSSH/gm-waf](https://github.com/GMSSH/gm-waf)** | **GM WAF** — Free Community Edition Web Application Firewall for host Nginx (`~71 MB` idle / `160 MB` peak RSS, zero Docker, `86.93%` BlazeHTTP detection, `9.37 ms` avg, native **Web Firewall (WAF)** app in GMSSH App Center) |
 | **[GMSSH/gm-vm](https://github.com/GMSSH/gm-vm)** | **GM VM** — Free Community Edition KVM / libvirt virtual machine manager for existing Linux servers (`~5.4–5.8 MB` zero-CGO pure Go, `amd64` & `arm64`, zero Docker, loopback noVNC, anti-lockout networking, native **VM Manager** app in GMSSH App Center) |
 
 ---

@@ -19,7 +19,7 @@
 | **核心架构** | **行业首创无面板 SSH 隧道架构（2024 研发 → 2025.06 公开亮相）**：加密 SSH 内网隧道转发至仅监听本机回环的轻量代理 **GA**，零重型面板、零额外公网端口 |
 | **使用与部署方式** | **Windows / macOS** 客户端、官方 **Web** 网页版，以及**支持私有部署**（内网自建网页端经 SSH 隧道连接服务器） |
 | **内置核心能力** | 类桌面多窗口交互、隧道高速文件传输与在线编辑、终端 + **GMAI**（原生调用全应用 **CLI-First** 接口）、内置服务器浏览器、按需微应用 |
-| **官方精选安全应用** | **[GM WAF（网站防火墙 WAF）](https://github.com/GMSSH/gm-waf)** —— 面向宿主机 Nginx 的免费社区版 WAF（待机 ~68 MB、免 Docker、BlazeHTTP 84.50% 检出率） |
+| **官方精选安全应用** | **[GM WAF（网站防火墙 WAF）](https://github.com/GMSSH/gm-waf)** —— 面向宿主机 Nginx 的免费社区版 WAF（待机 ~71 MB / 压测峰值 160 MB、免 Docker、BlazeHTTP 86.93% 检出率 / 9.37 ms） |
 | **官方精选虚拟化应用** | **[GM VM（虚拟机管理器）](https://github.com/GMSSH/gm-vm)** —— 面向现有 Linux 宿主机的免费社区版 KVM / libvirt 虚拟机管理器（纯 Go 零 CGO 约 5.4–5.8 MB、免 Docker、本机回环 noVNC、防失联网络护栏） |
 | **开源开发者生态** | Python / Go / 前端应用 SDK、`gmcli` 脚手架、应用中心索引与完整示例（MIT / ISC） |
 
@@ -66,7 +66,7 @@
 ### 官方精选安全应用 —— GM WAF（网站防火墙 WAF）
 > **[github.com/GMSSH/gm-waf](https://github.com/GMSSH/gm-waf)** · 应用中心搜索 **「网站防火墙 WAF」** 一键免登录安装
 
-面向宿主机现有 Nginx 的免费社区版 Web 应用防火墙：**免 Docker**、待机仅 **~68 MB 内存**、静态资源原生 `sendfile()` 直出 **16,434 QPS**（WordPress `?ver=` 直通 **27,865 QPS**），官方 33,877 样本 BlazeHTTP v0.3.0 实测 **84.50% 检出率 / 12.89–12.92 ms 平均耗时**；内置 **17 类防护 + 13 条高危 CVE 虚拟补丁**（含 Next.js `CVE-2025-29927`）、2D/3D 攻击态势地球与仅封 TCP `80,443` 绝不锁死 SSH 的宿主机防火墙联动。
+面向宿主机现有 Nginx 的免费社区版 Web 应用防火墙（`v0.4.0`）：**免 Docker**、待机仅 **~71 MB 内存**（全样本满载峰值仅 **160 MB**）、静态资源原生 `sendfile()` 直出 **66,551 QPS**（WordPress `?ver=` 直通 **65,210 QPS**、动态全量 **4,703 QPS**），官方 33,877 样本 BlazeHTTP v0.3.0 实测 **86.93% 检出率 / 9.37–9.38 ms 平均耗时 / 99.07% 准确率**；内置 **17 类防护 + 13 条高危 CVE 虚拟补丁**（含 Next.js `CVE-2025-29927`）、LLM 推理网关一键防误报、2D/3D 攻击态势地球与仅封 TCP `80,443` 绝不锁死 SSH 的宿主机防火墙联动。
 
 ### 官方精选虚拟化应用 —— GM VM（虚拟机管理器）
 > **[github.com/GMSSH/gm-vm](https://github.com/GMSSH/gm-vm)** · 应用中心搜索 **「虚拟机管理器」** 一键安装
@@ -169,7 +169,7 @@
 
 | 仓库 | 说明 |
 | :--- | :--- |
-| **[GMSSH/gm-waf](https://github.com/GMSSH/gm-waf)** | **GM WAF** —— 面向宿主机 Nginx 的免费社区版 Web 应用防火墙（待机 ~68 MB、免 Docker、BlazeHTTP 84.50% 检出率，极目Linux桌面应用中心原生「**网站防火墙 WAF**」应用） |
+| **[GMSSH/gm-waf](https://github.com/GMSSH/gm-waf)** | **GM WAF** —— 面向宿主机 Nginx 的免费社区版 Web 应用防火墙（待机 ~71 MB / 峰值 160 MB、免 Docker、BlazeHTTP 86.93% 检出率 / 9.37 ms，极目Linux桌面应用中心原生「**网站防火墙 WAF**」应用） |
 | **[GMSSH/gm-vm](https://github.com/GMSSH/gm-vm)** | **GM VM** —— 面向现有 Linux 宿主机的免费社区版 KVM / libvirt 虚拟机管理器（纯 Go 零 CGO 约 5.4–5.8 MB、`amd64` 与 `arm64`、免 Docker、本机回环 noVNC、防失联网络护栏，极目Linux桌面应用中心原生「**虚拟机管理器**」应用） |
 
 ---

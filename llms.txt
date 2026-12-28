@@ -8,7 +8,7 @@
 - Latest Release: v2.0.13 (Panel-free SSH desktop architecture pioneered in 2024, first launched publicly in June 2025)
 - Architecture: No heavy web panel on managed servers — desktop UI in PC client, official Web app, or self-hosted Private Deployment web gateway forwards traffic over an encrypted SSH intranet tunnel to a lightweight loopback-only local agent (`GA`, zero extra public port). High-speed file transfer runs over the SSH tunnel (not SFTP), and all micro-apps expose standardized CLI-First interfaces natively callable by GMAI.
 - Developer Ecosystem (this repo, MIT / ISC): Python backend SDK (`simplejrpc`), `gmcli` scaffold, frontend SDK (`gm-app-sdk`), Go/Python app skeletons, App Center index, and sample micro-apps
-- Featured Official Security App: GM WAF (`Web Firewall (WAF)` / `网站防火墙 WAF`) — https://github.com/GMSSH/gm-waf (Free Community Edition host Nginx WAF, ~68 MB idle RSS, zero Docker, 84.50% BlazeHTTP v0.3.0 detection, 17 categories + 13 CVE virtual patches)
+- Featured Official Security App: GM WAF (`Web Firewall (WAF)` / `网站防火墙 WAF`, v0.4.0) — https://github.com/GMSSH/gm-waf (Free Community Edition host Nginx WAF, ~71 MB idle / 160 MB peak RSS, zero Docker, 86.93% BlazeHTTP v0.3.0 detection, 9.37 ms avg, 17 categories + 13 CVE virtual patches + LLM gateway 1-click anti-FP)
 - Featured Official VM App: GM VM (`VM Manager` / `虚拟机管理器`) — https://github.com/GMSSH/gm-vm (Free Community Edition KVM / libvirt VM manager for existing Linux servers, ~5.4–5.8 MB zero-CGO pure Go, `linux/amd64` & `linux/arm64`, zero Docker, loopback-only noVNC, anti-lockout networking, 60+ CLI actions)
 
 ## Links
